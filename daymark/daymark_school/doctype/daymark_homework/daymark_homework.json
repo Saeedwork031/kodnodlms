@@ -1,0 +1,134 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Homework",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "course_link",
+    "lesson",
+    "assignment",
+    "attachment",
+    "title",
+    "instructions",
+    "due_at",
+    "late_policy",
+    "max_versions",
+    "rubric",
+    "pass_percent",
+    "state",
+    "revision",
+    "published_by"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "course_link",
+      "label": "Course Link",
+      "fieldtype": "Link",
+      "options": "Daymark Course Link",
+      "reqd": 1
+    },
+    {
+      "fieldname": "lesson",
+      "label": "Lesson",
+      "fieldtype": "Link",
+      "options": "Course Lesson",
+      "reqd": 1
+    },
+    {
+      "fieldname": "assignment",
+      "label": "Assignment",
+      "fieldtype": "Link",
+      "options": "LMS Assignment",
+      "reqd": 1
+    },
+    {
+      "fieldname": "attachment",
+      "label": "Attachment",
+      "fieldtype": "Link",
+      "options": "File"
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "instructions",
+      "label": "Instructions",
+      "fieldtype": "Long Text",
+      "reqd": 1
+    },
+    {
+      "fieldname": "due_at",
+      "label": "Due At",
+      "fieldtype": "Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "late_policy",
+      "label": "Late Policy",
+      "fieldtype": "Select",
+      "options": "Reject\nAllow",
+      "reqd": 1
+    },
+    {
+      "fieldname": "max_versions",
+      "label": "Max Versions",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "rubric",
+      "label": "Rubric",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "pass_percent",
+      "label": "Pass Percent",
+      "fieldtype": "Percent",
+      "default": "50"
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Draft\nPublished",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "published_by",
+      "label": "Published By",
+      "fieldtype": "Link",
+      "options": "User"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

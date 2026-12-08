@@ -1,0 +1,19 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_portals, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): <workspace>/work/frappe-bench/logs/frappe.testing.log
+
+Running 3 integration tests for daymark
+
+daymark.tests.test_portals.TestPortals
+  ▸ <workspace>/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_guessed_child_and_foreign_campus_are_denied
+    ✔  test_relationship_revocation_takes_effect_immediately
+    ✔  test_verified_siblings_have_separate_real_balances
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 3.235s
+
+OK

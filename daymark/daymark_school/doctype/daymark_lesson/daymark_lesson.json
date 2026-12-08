@@ -1,0 +1,127 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Lesson",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "school_class",
+    "schedule",
+    "teacher",
+    "substitute",
+    "school_date",
+    "starts_at",
+    "ends_at",
+    "course",
+    "room",
+    "state",
+    "revision",
+    "notes",
+    "updated_by"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "school_class",
+      "label": "School Class",
+      "fieldtype": "Link",
+      "options": "Daymark Class",
+      "reqd": 1
+    },
+    {
+      "fieldname": "schedule",
+      "label": "Schedule",
+      "fieldtype": "Link",
+      "options": "Course Schedule",
+      "reqd": 1
+    },
+    {
+      "fieldname": "teacher",
+      "label": "Teacher",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "substitute",
+      "label": "Substitute",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "school_date",
+      "label": "School Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "starts_at",
+      "label": "Starts At",
+      "fieldtype": "Time",
+      "reqd": 1
+    },
+    {
+      "fieldname": "ends_at",
+      "label": "Ends At",
+      "fieldtype": "Time",
+      "reqd": 1
+    },
+    {
+      "fieldname": "course",
+      "label": "Course",
+      "fieldtype": "Link",
+      "options": "Course",
+      "reqd": 1
+    },
+    {
+      "fieldname": "room",
+      "label": "Room",
+      "fieldtype": "Link",
+      "options": "Room",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Planned\nDelivered\nMissed\nSubstituted",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "updated_by",
+      "label": "Updated By",
+      "fieldtype": "Link",
+      "options": "User"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

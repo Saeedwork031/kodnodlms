@@ -1,0 +1,12 @@
+Synthetic local verification · 2026-12-01
+> daymark@ test:e2e /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/outputs/daymark
+> playwright test -c tests/e2e/playwright.config.ts
+Running 7 tests using 1 worker
+✓  1 tests/e2e/school.spec.ts:28:3 › Real school records › teacher saves 7/1 attendance, reloads, and signs in again (3.0s)
+✓  2 tests/e2e/school.spec.ts:55:3 › Real school records › owner sees saved register and posts 5000 fee with 3000 payment (2.2s)
+✓  3 tests/e2e/school.spec.ts:80:3 › Real school records › private queued report completes and its CSV downloads (6.2s)
+✓  4 tests/e2e/school.spec.ts:102:3 › Real school records › foreign campus teacher gets no roster or finance through direct URLs (606ms)
+✓  5 tests/e2e/school.spec.ts:126:3 › Real school records › mobile register stays usable with reduced motion and keyboard focus (624ms)
+✓  6 tests/e2e/school.spec.ts:146:3 › Real school records › expense requires independent review through the common inbox and survives reload (2.0s)
+✓  7 tests/e2e/school.spec.ts:193:3 › Real school records › notification preferences persist without granting teacher approval access (862ms)
+7 passed (16.9s)

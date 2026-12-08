@@ -1,0 +1,111 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Stock Count",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "warehouse",
+    "count_date",
+    "period",
+    "rows",
+    "fingerprint",
+    "state",
+    "revision",
+    "reason",
+    "counted_by",
+    "approved_by",
+    "reconciliation"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "warehouse",
+      "label": "Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse",
+      "reqd": 1
+    },
+    {
+      "fieldname": "count_date",
+      "label": "Count Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "period",
+      "label": "Period",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "rows",
+      "label": "Rows",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "fingerprint",
+      "label": "Fingerprint",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Pending\nApproved\nRejected",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    },
+    {
+      "fieldname": "counted_by",
+      "label": "Counted By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "reconciliation",
+      "label": "Reconciliation",
+      "fieldtype": "Link",
+      "options": "Stock Reconciliation"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

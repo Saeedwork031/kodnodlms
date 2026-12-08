@@ -1,0 +1,122 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Import Batch",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "kind",
+    "school_class",
+    "policy_reference",
+    "source_system",
+    "mapping",
+    "source_fingerprint",
+    "state",
+    "revision",
+    "requested_by",
+    "approved_by",
+    "total",
+    "last_activity",
+    "last_error"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "kind",
+      "label": "Kind",
+      "fieldtype": "Select",
+      "options": "Students\nStaff Attendance\nOpening Balances",
+      "reqd": 1,
+      "default": "Students"
+    },
+    {
+      "fieldname": "school_class",
+      "label": "School Class",
+      "fieldtype": "Link",
+      "options": "Daymark Class"
+    },
+    {
+      "fieldname": "policy_reference",
+      "label": "Policy Reference",
+      "fieldtype": "Link",
+      "options": "Daymark Accounting Policy"
+    },
+    {
+      "fieldname": "source_system",
+      "label": "Source System",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "mapping",
+      "label": "Mapping",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "source_fingerprint",
+      "label": "Source Fingerprint",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Draft\nQueued\nRunning\nPaused\nCompleted\nCancelled",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "requested_by",
+      "label": "Requested By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "total",
+      "label": "Total",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "last_activity",
+      "label": "Last Activity",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "last_error",
+      "label": "Last Error",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_commerce, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/logs/frappe.testing.log
+
+Running 6 integration tests for daymark
+
+daymark.tests.test_commerce.TestCommerce
+  ▸ /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_pack_sale_return_book_and_allocate_credit_without_cash
+       ▸  /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/apps/frappe/frappe/model/qb_query.py:163: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2024-01-01) deprecated for removal (from v17 onwards); note:
+       ▸   The 'limit_page_length' parameter is deprecated. Use 'limit' instead.
+       ▸  
+       ▸    deprecation_warning(
+    ✔  test_partial_receipt_over_receipt_billing_and_duplicate_supplier_number
+    ✔  test_purchase_ten_sets_return_one_bill_nine_and_pay_once
+    ✔  test_request_permissions_urgent_policy_and_failed_post_are_atomic
+    ✔  test_return_and_credit_deny_foreign_student_and_wrong_source
+    ✔  test_separate_delivery_and_invoice_snapshot_and_insufficient_stock
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 7.270s
+
+OK

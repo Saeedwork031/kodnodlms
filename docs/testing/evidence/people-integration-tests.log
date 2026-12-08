@@ -1,0 +1,28 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_people, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/logs/frappe.testing.log
+
+Running 8 integration tests for daymark
+
+daymark.tests.test_people.TestPeople
+  ▸ /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_contract_history_approvals_and_private_fields
+       ▸  /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/apps/frappe/frappe/model/qb_query.py:163: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2024-01-01) deprecated for removal (from v17 onwards); note:
+       ▸   The 'limit_page_length' parameter is deprecated. Use 'limit' instead.
+       ▸  
+       ▸    deprecation_warning(
+    ✔  test_future_exit_enforced_without_scheduler
+    ✔  test_hourly_leave_native_fraction_and_remaining_attendance
+    ✔  test_missing_days_employment_exit_and_synchronous_revocation
+    ✔  test_pending_balance_overlap_holidays_and_withdrawal
+    ✔  test_staff_month_revisions_finalization_reopening_and_student_separation
+    ✔  test_two_stage_leave_posts_only_after_hr_validation_and_cancels_once
+    ✔  test_unpaid_leave_closed_payroll_and_atomic_native_failure
+
+
+----------------------------------------------------------------------
+Ran 8 tests in 13.819s
+
+OK

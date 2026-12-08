@@ -1,0 +1,81 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Calendar Event",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "academic_year",
+    "holiday_list",
+    "school_date",
+    "is_holiday",
+    "previous_holiday",
+    "approved_by",
+    "reason"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "academic_year",
+      "label": "Academic Year",
+      "fieldtype": "Link",
+      "options": "Academic Year",
+      "reqd": 1
+    },
+    {
+      "fieldname": "holiday_list",
+      "label": "Holiday List",
+      "fieldtype": "Link",
+      "options": "Holiday List",
+      "reqd": 1
+    },
+    {
+      "fieldname": "school_date",
+      "label": "School Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "is_holiday",
+      "label": "Is Holiday",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "previous_holiday",
+      "label": "Previous Holiday",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Sale",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "company",
+    "student",
+    "rows",
+    "delivery_note",
+    "invoice",
+    "sold_by",
+    "reason"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "company",
+      "label": "Company",
+      "fieldtype": "Link",
+      "options": "Company",
+      "reqd": 1
+    },
+    {
+      "fieldname": "student",
+      "label": "Student",
+      "fieldtype": "Link",
+      "options": "Student",
+      "reqd": 1
+    },
+    {
+      "fieldname": "rows",
+      "label": "Rows",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "delivery_note",
+      "label": "Delivery Note",
+      "fieldtype": "Link",
+      "options": "Delivery Note",
+      "reqd": 1
+    },
+    {
+      "fieldname": "invoice",
+      "label": "Invoice",
+      "fieldtype": "Link",
+      "options": "Sales Invoice"
+    },
+    {
+      "fieldname": "sold_by",
+      "label": "Sold By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

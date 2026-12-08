@@ -1,0 +1,34 @@
+; Supervisor example. Install only after paths, users and policy are reviewed.
+; MariaDB and Redis must be separately supervised and network-restricted.
+[program:daymark-web]
+directory=/srv/daymark/frappe-bench/sites
+command=/srv/daymark/frappe-bench/env/bin/gunicorn --bind 127.0.0.1:8000 --workers 4 --threads 4 --timeout 120 --forwarded-allow-ips 127.0.0.1 frappe.app:application
+user=daymark
+autostart=true
+autorestart=true
+stopasgroup=true
+killasgroup=true
+redirect_stderr=true
+stdout_logfile=/var/log/daymark/web.log
+
+[program:daymark-worker]
+directory=/srv/daymark/frappe-bench/sites
+command=/srv/daymark/frappe-bench/env/bin/python -m frappe.utils.bench_helper frappe worker --queue short,default,long --quiet
+user=daymark
+autostart=true
+autorestart=true
+stopasgroup=true
+killasgroup=true
+redirect_stderr=true
+stdout_logfile=/var/log/daymark/worker.log
+
+[program:daymark-scheduler]
+directory=/srv/daymark/frappe-bench/sites
+command=/srv/daymark/frappe-bench/env/bin/python -m frappe.utils.bench_helper frappe schedule
+user=daymark
+autostart=true
+autorestart=true
+stopasgroup=true
+killasgroup=true
+redirect_stderr=true
+stdout_logfile=/var/log/daymark/scheduler.log

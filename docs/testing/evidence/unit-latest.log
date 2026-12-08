@@ -1,0 +1,26 @@
+
+> daymark@ test:unit <daymark>
+> python3 scripts/check.py unit
+
+test_deposit_cannot_overcollect_on_last_month (test_calculations.MoneyRulesTest.test_deposit_cannot_overcollect_on_last_month) ... ok
+test_deposit_stops_at_cap_in_month_eleven (test_calculations.MoneyRulesTest.test_deposit_stops_at_cap_in_month_eleven) ... ok
+test_discount_rounding_is_half_up (test_calculations.MoneyRulesTest.test_discount_rounding_is_half_up) ... ok
+test_partial_payment_and_credit_fixture (test_calculations.MoneyRulesTest.test_partial_payment_and_credit_fixture) ... ok
+test_proration_uses_actual_period_days (test_calculations.MoneyRulesTest.test_proration_uses_actual_period_days) ... ok
+test_late_and_excused_mapping (test_calculations.RegisterRulesTest.test_late_and_excused_mapping) ... ok
+test_missing_extra_or_duplicate_student_is_rejected (test_calculations.RegisterRulesTest.test_missing_extra_or_duplicate_student_is_rejected) ... ok
+test_order_changes_do_not_change_eligibility (test_calculations.RegisterRulesTest.test_order_changes_do_not_change_eligibility) ... ok
+test_percentage_policy_separates_credit_from_eligible_days (test_calculations.RegisterRulesTest.test_percentage_policy_separates_credit_from_eligible_days) ... ok
+test_field_mapping_and_missing_columns (test_csv.CsvSafetyTest.test_field_mapping_and_missing_columns) ... ok
+test_formula_injection_and_leading_whitespace (test_csv.CsvSafetyTest.test_formula_injection_and_leading_whitespace) ... ok
+test_utf8_size_and_null_byte_limits (test_csv.CsvSafetyTest.test_utf8_size_and_null_byte_limits) ... ok
+test_invalid_period_and_calendar (test_fee_calendar.FeeCalendarTests.test_invalid_period_and_calendar) ... ok
+test_month_end_leap_year_and_next_month_due (test_fee_calendar.FeeCalendarTests.test_month_end_leap_year_and_next_month_due) ... ok
+test_proration_rounding_and_one_time_charges (test_fee_calendar.FeeCalendarTests.test_proration_rounding_and_one_time_charges) ... ok
+test_calendar_join_exit_includes_eligible_holidays (test_payroll_proration.PayrollProrationTest.test_calendar_join_exit_includes_eligible_holidays) ... ok
+test_calendar_revision_and_half_unpaid_leave (test_payroll_proration.PayrollProrationTest.test_calendar_revision_and_half_unpaid_leave) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.004s
+
+OK

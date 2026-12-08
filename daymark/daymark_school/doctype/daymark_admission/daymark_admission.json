@@ -1,0 +1,154 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Admission",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "applicant",
+    "school_class",
+    "application_date",
+    "joining_date",
+    "kind",
+    "state",
+    "guardian",
+    "relation",
+    "b_form_status",
+    "documents",
+    "student",
+    "approved_by",
+    "revision",
+    "decision_reason",
+    "source_id",
+    "admission_policy",
+    "fee_plan"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "applicant",
+      "label": "Applicant",
+      "fieldtype": "Link",
+      "options": "Student Applicant",
+      "reqd": 1
+    },
+    {
+      "fieldname": "school_class",
+      "label": "School Class",
+      "fieldtype": "Link",
+      "options": "Daymark Class",
+      "reqd": 1
+    },
+    {
+      "fieldname": "application_date",
+      "label": "Application Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "joining_date",
+      "label": "Joining Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "kind",
+      "label": "Kind",
+      "fieldtype": "Select",
+      "options": "New\nExisting",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Applied\nApproved\nRejected",
+      "reqd": 1
+    },
+    {
+      "fieldname": "guardian",
+      "label": "Guardian",
+      "fieldtype": "Link",
+      "options": "Guardian"
+    },
+    {
+      "fieldname": "relation",
+      "label": "Relation",
+      "fieldtype": "Select",
+      "options": "Mother\nFather\nOthers",
+      "default": "Others"
+    },
+    {
+      "fieldname": "b_form_status",
+      "label": "B Form Status",
+      "fieldtype": "Select",
+      "options": "Pending\nReceived\nNot required",
+      "reqd": 1
+    },
+    {
+      "fieldname": "documents",
+      "label": "Documents",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "student",
+      "label": "Student",
+      "fieldtype": "Link",
+      "options": "Student"
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "decision_reason",
+      "label": "Decision Reason",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "source_id",
+      "label": "Source Id",
+      "fieldtype": "Data",
+      "unique": 1
+    },
+    {
+      "fieldname": "admission_policy",
+      "label": "Admission Policy",
+      "fieldtype": "Link",
+      "options": "Daymark Admission Policy"
+    },
+    {
+      "fieldname": "fee_plan",
+      "label": "Fee Plan",
+      "fieldtype": "Link",
+      "options": "Daymark Fee Plan"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

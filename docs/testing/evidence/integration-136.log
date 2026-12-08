@@ -1,0 +1,162 @@
+daymark.tests.test_quizzes.TestQuizzes
+    ✔  test_answer_keys_are_absent_and_bank_is_denied_to_students
+    ✔  test_changed_revision_foreign_questions_and_forged_choices_are_rejected
+    ✔  test_native_scoring_retry_and_learning_completion
+    ✔  test_server_deadline_expires_attempt_without_accepting_late_answers
+    ✔  test_wrong_answer_is_scored_zero_and_does_not_complete_lesson
+daymark.tests.test_finance.TestFinance
+    ✔  test_5000_invoice_3000_receipt_2000_due_balances_ledger
+    ✔  test_advance_is_unallocated_and_can_be_reversed
+    ✔  test_closed_period_and_teacher_posting_are_rejected
+    ✔  test_duplicate_charge_reference_cannot_create_second_invoice
+    ✔  test_native_account_item_invoice_access_is_denied_outside_posting
+    ✔  test_overpayment_and_cross_student_allocation_are_rejected
+    ✔  test_payment_retry_creates_one_receipt
+daymark.tests.test_billing.TestBilling
+    ✔  test_existing_student_cannot_acquire_admission_fee_via_client_flag
+    ✔  test_new_admission_is_billed_once_and_item_discount_is_respected
+    ✔  test_stale_preview_and_ambiguous_midmonth_policy_are_rejected_atomically
+    ✔  test_supplemental_batch_is_allowed_without_rebilling_prior_students
+daymark.tests.test_people.TestPeople
+    ✔  test_contract_history_approvals_and_private_fields
+    ✔  test_future_exit_enforced_without_scheduler
+    ✔  test_hourly_leave_native_fraction_and_remaining_attendance
+    ✔  test_leave_reassignment_revokes_previous_approval_and_preserves_audit
+    ✔  test_missing_days_employment_exit_and_synchronous_revocation
+    ✔  test_pending_balance_overlap_holidays_and_withdrawal
+    ✔  test_staff_month_revisions_finalization_reopening_and_student_separation
+    ✔  test_two_stage_leave_posts_only_after_hr_validation_and_cancels_once
+    ✔  test_unpaid_leave_closed_payroll_and_atomic_native_failure
+daymark.tests.test_lifecycle.TestLifecycle
+    ✔  test_local_operator_authority_idempotency_and_owner_invitation
+    ✔  test_real_course_activation_prerequisites_retry_disable_and_conflict
+    ✔  test_support_expiry_revocation_and_disabled_identity_are_immediate
+    ✔  test_support_requires_grant_and_is_readonly_scoped_and_audited
+    ✔  test_suspended_private_file_denial_and_owner_report_worker_export
+    ✔  test_trial_expiry_suspension_export_policy_restore_and_audit
+daymark.tests.test_inventory.TestInventory
+    ✔  test_monthly_count_requires_independent_approval_and_retries_once
+    ✔  test_negative_stock_and_unapproved_prices_are_rejected
+    ✔  test_pack_version_preserves_component_allocations_and_no_pack_stock
+    ✔  test_receipt_issue_and_native_ledgers_reconcile
+    ✔  test_stock_movement_after_count_requires_rejection_and_recount
+    ✔  test_transfer_preserves_company_stock_and_denies_foreign_campus
+daymark.tests.test_reporting.TestReporting
+    ✔  test_failed_notification_retry_is_scoped_and_health_does_not_claim_unseen_worker
+    ✔  test_finance_metrics_reconcile_native_receipts_dues_and_balanced_company
+    ✔  test_missing_historical_calendar_is_unavailable_not_an_unmarked_workday
+    ✔  test_private_report_file_scope_cancellation_and_lease_recovery
+    ✔  test_revoked_requester_does_not_publish_an_export
+    ✔  test_unmarked_is_distinct_and_network_attendance_reconciles
+daymark.tests.test_imports.TestImports
+    ✔  test_cancellation_preserves_accepted_rows_and_export_escapes_formulas
+    ✔  test_capacity_change_after_preview_rejects_row_without_partial_admission
+    ✔  test_crashed_chunk_rolls_back_only_uncommitted_work_and_access_revocation_pauses
+    ✔  test_dry_run_reports_duplicate_invalid_and_foreign_rows_before_mutations
+    ✔  test_resumed_chunks_deduplicate_students_guardians_and_preserve_original_dates
+daymark.tests.test_commerce.TestCommerce
+    ✔  test_pack_sale_return_book_and_allocate_credit_without_cash
+    ✔  test_partial_receipt_over_receipt_billing_and_duplicate_supplier_number
+    ✔  test_purchase_ten_sets_return_one_bill_nine_and_pay_once
+    ✔  test_request_permissions_urgent_policy_and_failed_post_are_atomic
+    ✔  test_return_and_credit_deny_foreign_student_and_wrong_source
+    ✔  test_separate_delivery_and_invoice_snapshot_and_insufficient_stock
+daymark.tests.test_scheduling.TestScheduling
+    ✔  test_failed_recurrence_rolls_back_all_lessons
+    ✔  test_holiday_foreign_subject_and_room_capacity_rejected
+    ✔  test_native_schedule_conflict_and_idempotency
+    ✔  test_teacher_delivery_and_optimistic_revision
+daymark.tests.test_outbox.TestOutbox
+    ✔  test_absence_targets_verified_guardian_once_and_revocation_hides_notice
+    ✔  test_campus_event_identifiers_do_not_collide
+    ✔  test_delivery_retry_creates_one_notification
+    ✔  test_failure_rolls_back_notifications_and_keeps_business_event
+    ✔  test_preferences_read_state_and_role_revocation_are_enforced
+    ✔  test_revoked_recipient_is_skipped
+daymark.tests.test_transaction_recovery.TestTransactionRecovery
+    ✔  test_exhausted_contention_is_visible_and_leaves_no_posting
+    ✔  test_rolled_back_financial_attempt_replays_once_without_duplicate_gl
+daymark.tests.test_transport.TestTransport
+    ✔  test_capacity_duplicate_foreign_scope_and_unavailable_vehicle
+    ✔  test_effective_fares_preserve_invoice_and_native_payroll_history  (5.03s)
+    ✔  test_foreign_rider_fare_approval_and_atomic_billing_failure  (2.44s)
+    ✔  test_midmonth_proration_reversal_and_history_guards  (3.1s)
+    ✔  test_replacement_capacity_atomicity_expiry_and_retained_service_history  (2.67s)
+    ✔  test_service_day_fare_segments_and_frozen_source_details  (2.11s)
+    ✔  test_vehicle_costs_odometer_correction_and_driver_history
+daymark.tests.test_students.TestStudentLifecycle
+    ✔  test_exit_then_readmission_uses_same_student_and_preserves_history
+    ✔  test_native_class_identity_uses_full_scope_not_short_campus_prefix
+    ✔  test_stale_transition_and_capacity_are_rejected
+    ✔  test_teacher_cannot_move_student_or_see_foreign_profile
+    ✔  test_transfer_keeps_origin_and_effective_rosters
+daymark.tests.test_admissions.TestAdmissions
+    ✔  test_cross_campus_class_and_guardian_are_rejected
+    ✔  test_existing_import_and_source_id_are_explicit
+    ✔  test_followup_records_received_document_and_audit
+    ✔  test_guardian_can_be_reused_for_siblings_without_merging_payers
+    ✔  test_pending_form_has_seven_day_followup_and_approval_enrolls_once
+    ✔  test_reject_requires_reason_and_does_not_create_student
+daymark.tests.test_attendance.TestAttendance
+    ✔  test_assigned_teacher_can_submit_but_cannot_correct
+    ✔  test_correction_cancels_only_changed_upstream_row_and_audits
+    ✔  test_daily_register_cannot_smuggle_a_period_reference
+    ✔  test_exam_register_does_not_overwrite_daily_native_attendance
+    ✔  test_key_reuse_with_changed_input_is_conflict
+    ✔  test_lost_response_retry_has_one_effect
+    ✔  test_monthly_report_excludes_drafts_holidays_and_preserves_unmarked
+    ✔  test_other_campus_and_foreign_student_are_denied
+    ✔  test_stale_revision_is_conflict
+    ✔  test_submit_persists_native_records_and_dashboard
+daymark.tests.test_assessments.TestAssessments
+    ✔  test_changed_exam_attendance_requires_another_review
+    ✔  test_changed_formative_score_blocks_review_and_manual_override_needs_reason
+    ✔  test_correction_amends_native_result_and_preserves_released_snapshot
+    ✔  test_foreign_teacher_and_cross_student_portal_read_are_denied
+    ✔  test_mapped_learning_score_retains_provenance_and_requires_independent_release
+    ✔  test_mapping_requires_principal_approval_and_does_not_allow_another_class
+    ✔  test_missing_attendance_out_of_range_marks_and_self_release_are_rejected
+    ✔  test_results_are_private_until_independent_release_and_native_records_reconcile
+daymark.tests.test_payroll.TestPayroll
+    ✔  test_advance_recovery_adjustment_and_ledger_reconciliation  (2.6s)
+    ✔  test_approval_payment_retry_reversal_and_scoped_payslip  (2.68s)
+    ✔  test_changed_preview_and_closed_accounting_period_are_atomic  (2.02s)
+    ✔  test_deposit_ten_native_payrolls_then_zero_and_liability  (10.3s)
+    ✔  test_hourly_unpaid_and_midmonth_contract_proration
+    ✔  test_join_exit_proration_uses_native_employee_boundaries  (2.99s)
+    ✔  test_missing_finalization_negative_net_and_scope
+    ✔  test_native_failure_rolls_back_slips_journals_and_period_close
+    ✔  test_reviewed_withholding_missing_review_and_native_tax_liability
+daymark.tests.test_identity.TestIdentity
+    ✔  test_existing_account_must_sign_in_and_password_cannot_be_reset
+    ✔  test_expiry_cross_scope_and_self_escalation_denied
+    ✔  test_one_use_invitation_sets_password_and_membership
+    ✔  test_owner_can_remove_other_role_but_not_self_or_owner
+daymark.tests.test_upstream_contracts.TestUpstreamContracts
+    ✔  test_native_document_fields_used_by_school_adapters_exist
+    ✔  test_supported_extensions_and_sensitive_storage_contracts
+daymark.tests.test_assignments.TestAssignments
+    ✔  test_feedback_history_survives_resubmission_and_stale_grading_is_rejected
+    ✔  test_late_policy_uses_server_time_and_rejects_after_cutoff
+    ✔  test_native_submission_retry_grading_and_learning_progress
+    ✔  test_private_image_reencoded_and_download_permission_revoked_with_enrollment
+    ✔  test_unpublished_foreign_teacher_and_out_of_range_marks_are_denied
+    ✔  test_unsafe_file_and_forged_grading_are_rejected_without_saved_submission
+daymark.tests.test_courses.TestCourses
+    ✔  test_published_course_outline_is_frozen_and_teacher_is_scoped
+    ✔  test_sync_uses_native_enrollment_and_retries_preserve_progress
+    ✔  test_unpublished_locked_and_foreign_lessons_are_denied
+    ✔  test_withdrawal_removes_access_without_deleting_progress
+daymark.tests.test_portals.TestPortals
+    ✔  test_guessed_child_and_foreign_campus_are_denied
+    ✔  test_relationship_revocation_takes_effect_immediately
+    ✔  test_verified_siblings_have_separate_real_balances
+daymark.tests.test_accounting.TestAccounting
+    ✔  test_advance_partial_allocation_retry_no_new_cash_and_scope
+    ✔  test_advance_refund_reconciles_and_approved_reverse_restores_balance
+    ✔  test_credit_refund_consumes_only_available_credit_and_cannot_cross_student
+    ✔  test_expense_journal_and_reversal_balance_and_remain_independently_approved
+    ✔  test_opening_receivable_uses_temporary_account_original_date_and_no_admission
+    ✔  test_self_approval_limit_revocation_expiry_and_closed_period_are_denied
+Ran 136 tests in 195.288s
+OK

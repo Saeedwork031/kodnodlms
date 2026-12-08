@@ -1,0 +1,136 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Payroll Run",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "company",
+    "period",
+    "version",
+    "state",
+    "revision",
+    "preview",
+    "fingerprint",
+    "native_documents",
+    "prepared_by",
+    "approved_by",
+    "paid_by",
+    "accrual_entry",
+    "payment_entry",
+    "payment_reference",
+    "reason"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "company",
+      "label": "Company",
+      "fieldtype": "Link",
+      "options": "Company",
+      "reqd": 1
+    },
+    {
+      "fieldname": "period",
+      "label": "Period",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "version",
+      "label": "Version",
+      "fieldtype": "Int",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Prepared\nPosted\nPaid\nRejected\nReversed",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "preview",
+      "label": "Preview",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "fingerprint",
+      "label": "Fingerprint",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "native_documents",
+      "label": "Native Documents",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "prepared_by",
+      "label": "Prepared By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "paid_by",
+      "label": "Paid By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "accrual_entry",
+      "label": "Accrual Entry",
+      "fieldtype": "Link",
+      "options": "Journal Entry"
+    },
+    {
+      "fieldname": "payment_entry",
+      "label": "Payment Entry",
+      "fieldtype": "Link",
+      "options": "Journal Entry"
+    },
+    {
+      "fieldname": "payment_reference",
+      "label": "Payment Reference",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

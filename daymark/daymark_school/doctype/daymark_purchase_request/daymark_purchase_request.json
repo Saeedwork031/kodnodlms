@@ -1,0 +1,131 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Purchase Request",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "company",
+    "supplier",
+    "needed_on",
+    "reason",
+    "rows",
+    "pack",
+    "pack_quantity",
+    "state",
+    "revision",
+    "requested_by",
+    "approved_by",
+    "purchase_order",
+    "urgent",
+    "urgent_policy"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "company",
+      "label": "Company",
+      "fieldtype": "Link",
+      "options": "Company",
+      "reqd": 1
+    },
+    {
+      "fieldname": "supplier",
+      "label": "Supplier",
+      "fieldtype": "Link",
+      "options": "Supplier",
+      "reqd": 1
+    },
+    {
+      "fieldname": "needed_on",
+      "label": "Needed On",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    },
+    {
+      "fieldname": "rows",
+      "label": "Rows",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "pack",
+      "label": "Pack",
+      "fieldtype": "Link",
+      "options": "Daymark Study Pack"
+    },
+    {
+      "fieldname": "pack_quantity",
+      "label": "Pack Quantity",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Pending\nApproved\nRejected",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "requested_by",
+      "label": "Requested By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "purchase_order",
+      "label": "Purchase Order",
+      "fieldtype": "Link",
+      "options": "Purchase Order"
+    },
+    {
+      "fieldname": "urgent",
+      "label": "Urgent",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "urgent_policy",
+      "label": "Urgent Policy",
+      "fieldtype": "Link",
+      "options": "Daymark Purchasing Policy"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

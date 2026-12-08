@@ -1,0 +1,112 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Staff Policy",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "company",
+    "holiday_list",
+    "title",
+    "effective_from",
+    "daily_hours",
+    "leave_year_start_month",
+    "annual_paid_days",
+    "proration",
+    "deposit_percent",
+    "deposit_cap",
+    "approved_by"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "company",
+      "label": "Company",
+      "fieldtype": "Link",
+      "options": "Company",
+      "reqd": 1
+    },
+    {
+      "fieldname": "holiday_list",
+      "label": "Holiday List",
+      "fieldtype": "Link",
+      "options": "Holiday List",
+      "reqd": 1
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_from",
+      "label": "Effective From",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "daily_hours",
+      "label": "Daily Hours",
+      "fieldtype": "Float",
+      "reqd": 1
+    },
+    {
+      "fieldname": "leave_year_start_month",
+      "label": "Leave Year Start Month",
+      "fieldtype": "Int",
+      "reqd": 1
+    },
+    {
+      "fieldname": "annual_paid_days",
+      "label": "Annual Paid Days",
+      "fieldtype": "Float",
+      "reqd": 1
+    },
+    {
+      "fieldname": "proration",
+      "label": "Proration",
+      "fieldtype": "Select",
+      "options": "Working Days\nCalendar Days",
+      "reqd": 1
+    },
+    {
+      "fieldname": "deposit_percent",
+      "label": "Deposit Percent",
+      "fieldtype": "Percent",
+      "reqd": 1
+    },
+    {
+      "fieldname": "deposit_cap",
+      "label": "Deposit Cap",
+      "fieldtype": "Currency",
+      "reqd": 1
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

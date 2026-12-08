@@ -1,0 +1,129 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Campus",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus_name",
+    "school_name",
+    "abbreviation",
+    "academic_year",
+    "company",
+    "cost_center",
+    "warehouse",
+    "timezone",
+    "holiday_list",
+    "working_days",
+    "currency",
+    "is_demo",
+    "active",
+    "setup_step",
+    "setup_fingerprint"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus_name",
+      "label": "Campus Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "school_name",
+      "label": "School Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "abbreviation",
+      "label": "Abbreviation",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "academic_year",
+      "label": "Academic Year",
+      "fieldtype": "Link",
+      "options": "Academic Year",
+      "reqd": 1
+    },
+    {
+      "fieldname": "company",
+      "label": "Company",
+      "fieldtype": "Link",
+      "options": "Company"
+    },
+    {
+      "fieldname": "cost_center",
+      "label": "Cost Center",
+      "fieldtype": "Link",
+      "options": "Cost Center"
+    },
+    {
+      "fieldname": "warehouse",
+      "label": "Warehouse",
+      "fieldtype": "Link",
+      "options": "Warehouse"
+    },
+    {
+      "fieldname": "timezone",
+      "label": "Timezone",
+      "fieldtype": "Data",
+      "default": "Asia/Karachi"
+    },
+    {
+      "fieldname": "holiday_list",
+      "label": "Holiday List",
+      "fieldtype": "Link",
+      "options": "Holiday List"
+    },
+    {
+      "fieldname": "working_days",
+      "label": "Working Days",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "currency",
+      "label": "Currency",
+      "fieldtype": "Link",
+      "options": "Currency",
+      "reqd": 1,
+      "default": "PKR"
+    },
+    {
+      "fieldname": "is_demo",
+      "label": "Is Demo",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "active",
+      "label": "Active",
+      "fieldtype": "Check",
+      "default": "1"
+    },
+    {
+      "fieldname": "setup_step",
+      "label": "Setup Step",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "setup_fingerprint",
+      "label": "Setup Fingerprint",
+      "fieldtype": "Data"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ],
+  "title_field": "campus_name"
+}

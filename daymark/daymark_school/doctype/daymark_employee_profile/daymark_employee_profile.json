@@ -1,0 +1,80 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Employee Profile",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "employee",
+    "user",
+    "manager",
+    "revision",
+    "exit_date",
+    "exit_reason",
+    "access_revoked"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "employee",
+      "label": "Employee",
+      "fieldtype": "Link",
+      "options": "Employee",
+      "reqd": 1
+    },
+    {
+      "fieldname": "user",
+      "label": "User",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "manager",
+      "label": "Manager",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "exit_date",
+      "label": "Exit Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "exit_reason",
+      "label": "Exit Reason",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "access_revoked",
+      "label": "Access Revoked",
+      "fieldtype": "Check",
+      "default": "0"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

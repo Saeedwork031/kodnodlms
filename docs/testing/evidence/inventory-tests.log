@@ -1,0 +1,22 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_inventory, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/logs/frappe.testing.log
+
+Running 6 integration tests for daymark
+
+daymark.tests.test_inventory.TestInventory
+  ▸ /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_monthly_count_requires_independent_approval_and_retries_once
+    ✔  test_negative_stock_and_unapproved_prices_are_rejected
+    ✔  test_pack_version_preserves_component_allocations_and_no_pack_stock
+    ✔  test_receipt_issue_and_native_ledgers_reconcile
+    ✔  test_stock_movement_after_count_requires_rejection_and_recount
+    ✔  test_transfer_preserves_company_stock_and_denies_foreign_campus
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 4.106s
+
+OK

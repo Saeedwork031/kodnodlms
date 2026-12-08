@@ -1,0 +1,8 @@
+
+> daymark@ typecheck <daymark>
+> pnpm -C frontend typecheck
+
+
+> @daymark/frontend@0.1.0 typecheck <daymark>/frontend
+> vue-tsc --noEmit
+

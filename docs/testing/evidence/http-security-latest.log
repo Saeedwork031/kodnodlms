@@ -1,0 +1,15 @@
+Synthetic local verification · 2026-12-01
+test_cookie_from_one_site_cannot_authenticate_another (__main__.HttpSecurity.test_cookie_from_one_site_cannot_authenticate_another) ... ok
+test_employee_payslip_does_not_grant_payroll_review (__main__.HttpSecurity.test_employee_payslip_does_not_grant_payroll_review) ... ok
+test_import_and_service_health_are_role_scoped (__main__.HttpSecurity.test_import_and_service_health_are_role_scoped) ... ok
+test_legacy_cmd_cannot_bypass_route_restrictions (__main__.HttpSecurity.test_legacy_cmd_cannot_bypass_route_restrictions) ... ok
+test_logout_invalidates_replayed_session_cookie (__main__.HttpSecurity.test_logout_invalidates_replayed_session_cookie) ... ok
+test_missing_and_invalid_csrf_cannot_mutate (__main__.HttpSecurity.test_missing_and_invalid_csrf_cannot_mutate) ... ok
+test_native_hr_and_commerce_routes_are_closed (__main__.HttpSecurity.test_native_hr_and_commerce_routes_are_closed) ... ok
+test_private_image_download_checks_auth_and_draft_access (__main__.HttpSecurity.test_private_image_download_checks_auth_and_draft_access) ... ok
+test_private_people_modules_deny_learning_and_guardian_roles (__main__.HttpSecurity.test_private_people_modules_deny_learning_and_guardian_roles) ... ok
+test_report_download_is_private_scoped_csv_and_reconciles (__main__.HttpSecurity.test_report_download_is_private_scoped_csv_and_reconciles) ... ok
+test_student_bank_and_foreign_child_are_denied (__main__.HttpSecurity.test_student_bank_and_foreign_child_are_denied) ... ok
+test_upstream_api_and_desk_are_denied (__main__.HttpSecurity.test_upstream_api_and_desk_are_denied) ... ok
+Ran 12 tests in 4.888s
+OK

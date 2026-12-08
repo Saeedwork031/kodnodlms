@@ -1,0 +1,22 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_assignments, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): <workspace>/work/frappe-bench/logs/frappe.testing.log
+
+Running 6 integration tests for daymark
+
+daymark.tests.test_assignments.TestAssignments
+  ▸ <workspace>/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_feedback_history_survives_resubmission_and_stale_grading_is_rejected
+    ✔  test_late_policy_uses_server_time_and_rejects_after_cutoff
+    ✔  test_native_submission_retry_grading_and_learning_progress
+    ✔  test_private_image_reencoded_and_download_permission_revoked_with_enrollment
+    ✔  test_unpublished_foreign_teacher_and_out_of_range_marks_are_denied
+    ✔  test_unsafe_file_and_forged_grading_are_rejected_without_saved_submission  (5.47s)
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 7.673s
+
+OK

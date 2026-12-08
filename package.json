@@ -1,0 +1,22 @@
+{
+  "name": "daymark",
+  "private": true,
+  "packageManager": "pnpm@9.15.9",
+  "scripts": {
+    "dev": "pnpm -C frontend dev",
+    "build": "pnpm -C frontend build",
+    "lint": "pnpm -C frontend lint && python3 scripts/check_architecture.py",
+    "typecheck": "pnpm -C frontend typecheck",
+    "test:frontend": "pnpm -C frontend test",
+    "test:e2e": "playwright test -c tests/e2e/playwright.config.ts",
+    "format": "prettier --write \"frontend/src/**/*.{vue,ts,css}\" \"frontend/*.{ts,json}\"",
+    "format:check": "prettier --check \"frontend/src/**/*.{vue,ts,css}\" \"frontend/*.{ts,json}\"",
+    "test:unit": "python3 scripts/check.py unit",
+    "test:integration": "python3 scripts/check.py integration",
+    "lint:python": "python3 scripts/check.py python"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "prettier": "2.8.8"
+  }
+}

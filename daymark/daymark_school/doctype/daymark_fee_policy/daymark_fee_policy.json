@@ -1,0 +1,173 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Fee Policy",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "school_class",
+    "title",
+    "effective_from",
+    "effective_to",
+    "due_day",
+    "billing_calendar",
+    "invoice_day",
+    "due_month_offset",
+    "proration",
+    "manual_discount_limit",
+    "sibling_discount",
+    "staff_discount",
+    "security_treatment",
+    "security_waiver",
+    "supersedes",
+    "reason",
+    "version",
+    "state",
+    "approved_by",
+    "lines"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "school_class",
+      "label": "School Class",
+      "fieldtype": "Link",
+      "options": "Daymark Class",
+      "reqd": 1
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_from",
+      "label": "Effective From",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_to",
+      "label": "Effective To",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "due_day",
+      "label": "Due Day",
+      "fieldtype": "Int",
+      "default": "10"
+    },
+    {
+      "fieldname": "billing_calendar",
+      "label": "Billing Calendar",
+      "fieldtype": "Select",
+      "options": "Unconfigured\nMonthly",
+      "default": "Unconfigured"
+    },
+    {
+      "fieldname": "invoice_day",
+      "label": "Invoice Day",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "due_month_offset",
+      "label": "Due Month Offset",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "proration",
+      "label": "Proration",
+      "fieldtype": "Select",
+      "options": "Unconfigured\nFull Month\nCalendar Days",
+      "default": "Unconfigured"
+    },
+    {
+      "fieldname": "manual_discount_limit",
+      "label": "Manual Discount Limit",
+      "fieldtype": "Percent"
+    },
+    {
+      "fieldname": "sibling_discount",
+      "label": "Sibling Discount",
+      "fieldtype": "Percent"
+    },
+    {
+      "fieldname": "staff_discount",
+      "label": "Staff Discount",
+      "fieldtype": "Percent"
+    },
+    {
+      "fieldname": "security_treatment",
+      "label": "Security Treatment",
+      "fieldtype": "Select",
+      "options": "Unconfigured\nFee Income\nRefundable Deposit",
+      "default": "Unconfigured"
+    },
+    {
+      "fieldname": "security_waiver",
+      "label": "Security Waiver",
+      "fieldtype": "Select",
+      "options": "Unconfigured\nAllowed\nForbidden",
+      "default": "Unconfigured"
+    },
+    {
+      "fieldname": "supersedes",
+      "label": "Supersedes",
+      "fieldtype": "Link",
+      "options": "Daymark Fee Policy"
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "version",
+      "label": "Version",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Draft\nApproved\nRetired",
+      "reqd": 1
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "lines",
+      "label": "Lines",
+      "fieldtype": "Table",
+      "options": "Daymark Fee Policy Line",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

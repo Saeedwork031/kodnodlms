@@ -1,0 +1,16 @@
+{
+  "python": "3.14.2",
+  "node": "24.8.0",
+  "pnpm": "9.15.9",
+  "bench": "5.31.1",
+  "mariadb": "11.8.10",
+  "redis": "8.8.1",
+  "apps": {
+    "frappe": {"url": "https://github.com/frappe/frappe", "tag": "v16.61.0", "commit": "8b19f8c8e334b48e14ecee7231a1a98774c2ebd5"},
+    "erpnext": {"url": "https://github.com/frappe/erpnext", "tag": "v16.61.0", "commit": "d770a3a62e21113b61c0c9fb932ad5ee236b74ef"},
+    "education": {"url": "https://github.com/frappe/education", "tag": "v16.1.0", "commit": "93bc7075753369457919720690f80c6d2207b5f2"},
+    "payments": {"url": "https://github.com/frappe/payments", "tag": "v16.0.2", "commit": "b51f7a9887e1182d114598f0b8ab3ff06150ca0e"},
+    "hrms": {"url": "https://github.com/frappe/hrms", "tag": "v16.60.1", "commit": "c1a2f8a0b0ef946ff11fd5c4c33bb81129574999"},
+    "lms": {"url": "https://github.com/frappe/lms", "tag": "v16.5.0", "commit": "b2aa43580f583d5c07cec286f2ed02af473febea"}
+  }
+}

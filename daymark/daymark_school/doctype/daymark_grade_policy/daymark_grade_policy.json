@@ -1,0 +1,89 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Grade Policy",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "title",
+    "grading_scale",
+    "absent_handling",
+    "effective_from",
+    "effective_to",
+    "intervals",
+    "approved_by",
+    "promotion_grades"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "grading_scale",
+      "label": "Grading Scale",
+      "fieldtype": "Link",
+      "options": "Grading Scale",
+      "reqd": 1
+    },
+    {
+      "fieldname": "absent_handling",
+      "label": "Absent Handling",
+      "fieldtype": "Select",
+      "options": "Zero\nDefer",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_from",
+      "label": "Effective From",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_to",
+      "label": "Effective To",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "intervals",
+      "label": "Intervals",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "promotion_grades",
+      "label": "Promotion Grades",
+      "fieldtype": "JSON"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

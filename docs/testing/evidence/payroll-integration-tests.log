@@ -1,0 +1,33 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_payroll, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/logs/frappe.testing.log
+
+Running 9 integration tests for daymark
+
+daymark.tests.test_payroll.TestPayroll
+  ▸ /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_advance_recovery_adjustment_and_ledger_reconciliation  (2.1s)
+       ▸  /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+       ▸   `frappe.cache()` is deprecated, use `frappe.cache` instead.
+       ▸  
+       ▸    deprecation_warning(
+    ✔  test_approval_payment_retry_reversal_and_scoped_payslip  (2.37s)
+       ▸  /Users/mab/Documents/Codex/2026-12-01/updated-daymark-full-stack-engineering-prompt/work/frappe-bench/apps/frappe/frappe/model/qb_query.py:163: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2024-01-01) deprecated for removal (from v17 onwards); note:
+       ▸   The 'limit_page_length' parameter is deprecated. Use 'limit' instead.
+       ▸  
+       ▸    deprecation_warning(
+    ✔  test_changed_preview_and_closed_accounting_period_are_atomic
+    ✔  test_deposit_ten_native_payrolls_then_zero_and_liability  (7.09s)
+    ✔  test_hourly_unpaid_and_midmonth_contract_proration  (2.35s)
+    ✔  test_join_exit_proration_uses_native_employee_boundaries  (2.8s)
+    ✔  test_missing_finalization_negative_net_and_scope
+    ✔  test_native_failure_rolls_back_slips_journals_and_period_close
+    ✔  test_reviewed_withholding_missing_review_and_native_tax_liability
+
+
+----------------------------------------------------------------------
+Ran 9 tests in 27.248s
+
+OK

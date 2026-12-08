@@ -1,0 +1,54 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Register Entry",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 1,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "student",
+    "student_name",
+    "roll_number",
+    "attendance",
+    "upstream_attendance"
+  ],
+  "fields": [
+    {
+      "fieldname": "student",
+      "label": "Student",
+      "fieldtype": "Link",
+      "options": "Student",
+      "reqd": 1
+    },
+    {
+      "fieldname": "student_name",
+      "label": "Student Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "roll_number",
+      "label": "Roll Number",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "attendance",
+      "label": "Attendance",
+      "fieldtype": "Select",
+      "options": "Present\nLate\nAbsent-excused\nAbsent-unexcused",
+      "reqd": 1
+    },
+    {
+      "fieldname": "upstream_attendance",
+      "label": "Upstream Attendance",
+      "fieldtype": "Link",
+      "options": "Student Attendance"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": []
+}

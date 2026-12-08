@@ -1,0 +1,8 @@
+Real local Chrome · 2026-12-01 · fresh synthetic site
+Compiled frontend; native upstream records; loaded desktop/mobile screenshots visually inspected.
+
+✓  1 tests/e2e/academic.spec.ts:27:1 › owner prepares a separate academic session, term, class and future holiday (4.0s)
+✓  2 tests/e2e/academic.spec.ts:79:1 › timetable offers an available substitute and saves a reviewed schedule change (2.2s)
+✓  3 tests/e2e/academic.spec.ts:156:1 › teacher publishes a course and quiz, learner completes the sequence after re-sign-in (4.2s)
+✓  4 tests/e2e/academic.spec.ts:263:1 › guardian switches children on mobile and an open page clears when access is revoked (1.9s)
+4 passed (13.3s)

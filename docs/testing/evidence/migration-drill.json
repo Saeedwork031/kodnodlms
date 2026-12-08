@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "measured_at": "2026-12-01T10:57:48.426780+00:00",
+  "site": "daymark-recovery.localhost",
+  "owned_doctypes_before": 79,
+  "owned_doctypes_after": 94,
+  "seconds": 11.015,
+  "snapshot": {
+    "counts": {
+      "Student": 11,
+      "Daymark Enrollment": 11,
+      "Daymark Student Event": 3,
+      "Daymark Register": 2,
+      "Sales Invoice": 5,
+      "Payment Entry": 3,
+      "GL Entry": 33,
+      "Stock Ledger Entry": 10,
+      "Salary Slip": 1,
+      "Daymark Report Card": 8,
+      "Daymark Import Row": 6
+    },
+    "identity_hashes": {
+      "Student": "3218e0946462451b0b92cba5f2e7a3dabe90da77702aff958b9d7d6a2637956b",
+      "Daymark Enrollment": "22ba63641fc68aadd6536177fba1f053ff6a31282759241d4fb8da44fedd660e",
+      "Daymark Student Event": "706b03c97292c490167099ac23a1a6b94d781f475ec3e8f664ab2231debcaed7",
+      "Daymark Register": "a8d62585da883f4f7ac1c95c7d53b876bbaed99fa8fdb27299d2f3bd8af22899",
+      "Sales Invoice": "e8d18eab0b6b591a38e7299a0ef393ead85b9753f132ee951072606567445a35",
+      "Payment Entry": "6b854239201a35599e11bd43b3c2895a98d99c235e802d398cd683eae2302d7f",
+      "GL Entry": "0f4fa72373c599c8041a9548d756e1fb672d15c1f30979ed3561376c48317034",
+      "Stock Ledger Entry": "32b6b5ba1ac0059912591ba4723881afd18022cd07a7e2a172d518008c92e642",
+      "Salary Slip": "7ccb511441eb0ea1979487338dd944241fb56049817df44a8100fddc2e535474",
+      "Daymark Report Card": "58e0a8ccc1f88328a61d651c880c5829add842a23587c9c965de05add7677fa0",
+      "Daymark Import Row": "5d8235084d6aee4297bc5c2218b4bab6593a4d035d8865d763f3ecf88e9a34f4"
+    },
+    "debit": "170000.0",
+    "credit": "170000.0",
+    "outstanding": "4300.0",
+    "private_file_hashes": {
+      "965fbc7556": "209cfb14655f1c780ce325f899a444f62b30379cf923d94277ee0e81b311481c",
+      "cbe987b520": "209cfb14655f1c780ce325f899a444f62b30379cf923d94277ee0e81b311481c",
+      "ad84987452": "024f0112f9f3c340cf07ff261bf3745ee410d3c9cb078725f1bb488b30fe9c0a",
+      "e62fb70263": "726fb25579950f2c6326efd4f131d8b30d2ae1270f9474d983693e18090f7152",
+      "5d790f8aa0": "f2fd9044bc42396a0a9f1b3780fffcc46ef05886d04219491e01e8d311bbd50f",
+      "cba417497e": "f87c85b62d1869cad6a953bdc57303da2230623f193b22b8654553be32099f38",
+      "f9c7a85332": "9240debf3fe5c532978b87bd8b150f8d64575dcbc0b638c148d2d06a0d8c679b",
+      "f452280e6b": "ebdd21d2f4ca722236222d7f8bbcd4e8a7fd55c7efce58ab87bb2cd716a33a55",
+      "14dc4c772f": "caa75e84f495caf4f6d01751045690094b956848fb4c6554039ab999800f541f",
+      "bc9561a14a": "ad21ab76376b25860a9c4834482cf9beffeda0f67bd0254b6cf4f56d9f79fc83",
+      "254d1414ed": "209cfb14655f1c780ce325f899a444f62b30379cf923d94277ee0e81b311481c",
+      "3955bc7079": "209cfb14655f1c780ce325f899a444f62b30379cf923d94277ee0e81b311481c",
+      "62d2788aac": "209cfb14655f1c780ce325f899a444f62b30379cf923d94277ee0e81b311481c"
+    }
+  },
+  "checks": [
+    "existing restored database upgraded additively",
+    "stable source IDs and history",
+    "native financial and stock counts",
+    "unchanged debit/credit and receivables",
+    "private-file hashes and encryption key",
+    "restored sign-in",
+    "fees, accounting, inbox and reporting HTTP startup"
+  ],
+  "limitations": [
+    "Representative prior local Daymark schema, not an unavailable original school database export.",
+    "No production deployment or data rollback was performed."
+  ]
+}

@@ -1,0 +1,20 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_courses, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): <workspace>/work/frappe-bench/logs/frappe.testing.log
+
+Running 4 integration tests for daymark
+
+daymark.tests.test_courses.TestCourses
+  ▸ <workspace>/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_published_course_outline_is_frozen_and_teacher_is_scoped
+    ✔  test_sync_uses_native_enrollment_and_retries_preserve_progress
+    ✔  test_unpublished_locked_and_foreign_lessons_are_denied
+    ✔  test_withdrawal_removes_access_without_deleting_progress
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.141s
+
+OK

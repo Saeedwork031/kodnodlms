@@ -1,0 +1,155 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Leave Request",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "employee",
+    "policy",
+    "leave_kind",
+    "from_date",
+    "to_date",
+    "half_day",
+    "half_day_date",
+    "hours",
+    "requested_days",
+    "reason",
+    "state",
+    "revision",
+    "requested_by",
+    "manager",
+    "manager_approved_by",
+    "validated_by",
+    "leave_application"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "employee",
+      "label": "Employee",
+      "fieldtype": "Link",
+      "options": "Employee",
+      "reqd": 1
+    },
+    {
+      "fieldname": "policy",
+      "label": "Policy",
+      "fieldtype": "Link",
+      "options": "Daymark Staff Policy",
+      "reqd": 1
+    },
+    {
+      "fieldname": "leave_kind",
+      "label": "Leave Kind",
+      "fieldtype": "Select",
+      "options": "Paid\nUnpaid",
+      "reqd": 1
+    },
+    {
+      "fieldname": "from_date",
+      "label": "From Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "to_date",
+      "label": "To Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "half_day",
+      "label": "Half Day",
+      "fieldtype": "Check"
+    },
+    {
+      "fieldname": "half_day_date",
+      "label": "Half Day Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "hours",
+      "label": "Hours",
+      "fieldtype": "Float",
+      "precision": 2
+    },
+    {
+      "fieldname": "requested_days",
+      "label": "Requested Days",
+      "fieldtype": "Float",
+      "reqd": 1,
+      "precision": 6
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Pending\nManager Approved\nValidated\nRejected\nWithdrawn\nCancelled",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "requested_by",
+      "label": "Requested By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "manager",
+      "label": "Manager",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "manager_approved_by",
+      "label": "Manager Approved By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "validated_by",
+      "label": "Validated By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "leave_application",
+      "label": "Leave Application",
+      "fieldtype": "Link",
+      "options": "Leave Application"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

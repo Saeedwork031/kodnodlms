@@ -1,0 +1,89 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Student Event",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "student",
+    "event_type",
+    "effective_date",
+    "target_campus",
+    "target_class",
+    "reason",
+    "actor",
+    "promotion_report_card"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "student",
+      "label": "Student",
+      "fieldtype": "Link",
+      "options": "Student",
+      "reqd": 1
+    },
+    {
+      "fieldname": "event_type",
+      "label": "Event Type",
+      "fieldtype": "Select",
+      "options": "Admitted\nImported\nPromoted\nTransferred\nLeft\nReadmitted",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_date",
+      "label": "Effective Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "target_campus",
+      "label": "Target Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus"
+    },
+    {
+      "fieldname": "target_class",
+      "label": "Target Class",
+      "fieldtype": "Link",
+      "options": "Daymark Class"
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "actor",
+      "label": "Actor",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "promotion_report_card",
+      "label": "Promotion Report Card",
+      "fieldtype": "Link",
+      "options": "Daymark Report Card"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

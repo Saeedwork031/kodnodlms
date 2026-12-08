@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "checked_at": "2026-12-01T08:34:58.332258+00:00",
+  "site": "daymark-provision.localhost",
+  "resume": "Separate process at site/apps checkpoints; replayed Apps ready manifest after school transaction commit",
+  "native_counts_after_first_day": {
+    "Daymark Campus": 1,
+    "Daymark Invitation": 1,
+    "Daymark Campus Membership": 2,
+    "Student": 8,
+    "Daymark Enrollment": 8,
+    "Daymark Register": 1,
+    "Sales Invoice": 0,
+    "Payment Entry": 0,
+    "Email Queue": 0
+  },
+  "invitation_replay": "one invitation; same private link; second acceptance HTTP 409",
+  "first_day": "8 students, 1 submitted register, retries unchanged",
+  "suspension": "reads/writes denied immediately; owner export policy enforced; restoration retains records",
+  "isolation": "copied school cookie rejected by independent site",
+  "service_updates": "local operator only, versioned and audited",
+  "external_messages": 0,
+  "limits": [
+    "Synthetic local database; no hosted provisioning/deployment",
+    "Checkpoint replay models the crash boundary; this drill did not kill a provisioning process during SQL execution"
+  ]
+}

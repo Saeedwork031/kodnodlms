@@ -1,0 +1,33 @@
+[project]
+name = "daymark"
+authors = [{ name = "Daymark" }]
+description = "A campus-aware school workspace for Frappe, Education, ERPNext, and Learning"
+requires-python = ">=3.14,<3.15"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = ["pydantic==2.12.5"]
+
+[build-system]
+requires = ["flit_core>=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.frappe-dependencies]
+frappe = ">=16.61.0,<17.0.0"
+erpnext = ">=16.61.0,<17.0.0"
+education = ">=16.0.1,<17.0.0"
+hrms = ">=16.60.1,<17.0.0"
+lms = ">=16.5.0,<17.0.0"
+payments = ">=16.0.2,<17.0.0"
+
+[tool.ruff]
+line-length = 100
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit"]
+pythonpath = ["."]
+

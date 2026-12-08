@@ -1,0 +1,2 @@
+# Authenticated encrypted archives must not be normalized or text-merged.
+*.fernet binary

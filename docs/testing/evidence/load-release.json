@@ -1,0 +1,106 @@
+{
+  "measured_at": "2026-12-01T11:01:00.455740+00:00",
+  "profile": "release-four-teacher-pilot",
+  "dataset": {
+    "campuses": 20,
+    "students": 20000,
+    "classes": 500,
+    "attendance_users": 4
+  },
+  "environment": {
+    "os": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+    "cpu": "arm",
+    "logical_cpus": 8,
+    "memory_bytes": 17179869184,
+    "python": "3.14.2",
+    "server": "Werkzeug threaded localhost development server; MariaDB and Redis on the same host"
+  },
+  "results": {
+    "read": {
+      "requests": 12,
+      "concurrency": 4,
+      "p50_ms": 15.94,
+      "p95_ms": 19.6,
+      "p99_ms": 19.6,
+      "max_ms": 19.6,
+      "duration_seconds": 0.05,
+      "errors": 0,
+      "http_statuses": {
+        "200": 12
+      }
+    },
+    "submit": {
+      "requests": 4,
+      "concurrency": 4,
+      "p50_ms": 618.69,
+      "p95_ms": 620.95,
+      "p99_ms": 620.95,
+      "max_ms": 620.95,
+      "duration_seconds": 0.621,
+      "errors": 0,
+      "http_statuses": {
+        "200": 4
+      }
+    },
+    "retry": {
+      "requests": 4,
+      "concurrency": 4,
+      "p50_ms": 12.62,
+      "p95_ms": 12.68,
+      "p99_ms": 12.68,
+      "max_ms": 12.68,
+      "duration_seconds": 0.015,
+      "errors": 0,
+      "http_statuses": {
+        "200": 4
+      }
+    },
+    "reload": {
+      "requests": 4,
+      "concurrency": 4,
+      "p50_ms": 17.48,
+      "p95_ms": 21.98,
+      "p99_ms": 21.98,
+      "max_ms": 21.98,
+      "duration_seconds": 0.023,
+      "errors": 0,
+      "http_statuses": {
+        "200": 4
+      }
+    }
+  },
+  "foreign_campus_denials": 4,
+  "budgets": {
+    "read_p95_under_500ms": true,
+    "submit_p95_under_1000ms": true,
+    "all_responses_and_totals_correct": true
+  },
+  "limitations": [
+    "HTTP timings include local transport, session checks and serialization; no browser rendering time.",
+    "Synthetic attendance workload; not a production capacity certification.",
+    "Verify native register/ledger counts separately with verify_load.py."
+  ],
+  "native_reconciliation": {
+    "status": "PASS",
+    "actual": {
+      "students": 20000,
+      "enrollments": 20000,
+      "registers": 4,
+      "native_submitted_attendance": 160,
+      "native_cancelled_attendance": 0,
+      "audit_submissions": 4,
+      "completed_commands": 4,
+      "queued_source_events": 4
+    },
+    "expected": {
+      "students": 20000,
+      "enrollments": 20000,
+      "registers": 4,
+      "native_submitted_attendance": 160,
+      "native_cancelled_attendance": 0,
+      "audit_submissions": 4,
+      "completed_commands": 4,
+      "queued_source_events": 4
+    }
+  }
+}

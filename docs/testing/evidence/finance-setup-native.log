@@ -1,0 +1,7 @@
+daymark.tests.test_finance_setup.TestFinanceSetup
+    ✔  test_explicit_mapping_retry_and_native_invoice_receipt
+    ✔  test_foreign_company_and_shared_cost_center_are_denied  (7.33s)
+    ✔  test_invalid_accounts_stale_revision_and_posted_mapping_change_are_denied
+    ✔  test_school_roles_cannot_create_unscoped_companies_or_change_mapping
+Ran 4 tests in 19.002s
+OK

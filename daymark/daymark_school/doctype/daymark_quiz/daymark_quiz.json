@@ -1,0 +1,91 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Quiz",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "course_link",
+    "lesson",
+    "quiz",
+    "title",
+    "duration_seconds",
+    "max_attempts",
+    "state",
+    "revision"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "course_link",
+      "label": "Course Link",
+      "fieldtype": "Link",
+      "options": "Daymark Course Link",
+      "reqd": 1
+    },
+    {
+      "fieldname": "lesson",
+      "label": "Lesson",
+      "fieldtype": "Link",
+      "options": "Course Lesson",
+      "reqd": 1
+    },
+    {
+      "fieldname": "quiz",
+      "label": "Quiz",
+      "fieldtype": "Link",
+      "options": "LMS Quiz",
+      "reqd": 1
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "duration_seconds",
+      "label": "Duration Seconds",
+      "fieldtype": "Int",
+      "reqd": 1
+    },
+    {
+      "fieldname": "max_attempts",
+      "label": "Max Attempts",
+      "fieldtype": "Int",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Draft\nPublished",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

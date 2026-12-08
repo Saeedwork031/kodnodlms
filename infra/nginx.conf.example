@@ -1,0 +1,42 @@
+# HTTP-context example. Replace the exact hostname/site and certificate paths.
+# Never pass a client-selected site header upstream. Not installed by this repository.
+limit_req_zone $binary_remote_addr zone=daymark_login:10m rate=5r/s;
+upstream daymark_web { server 127.0.0.1:8000; }
+server {
+    listen 80;
+    server_name school.example.invalid;
+    return 301 https://school.example.invalid$request_uri;
+}
+server {
+    listen 443 ssl;
+    server_name school.example.invalid;
+    ssl_certificate /run/secrets/daymark-fullchain.pem;
+    ssl_certificate_key /run/secrets/daymark-key.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    client_max_body_size 4m;
+    root /srv/daymark/frappe-bench/sites;
+    add_header X-Content-Type-Options nosniff always;
+    add_header Referrer-Policy same-origin always;
+    location /assets/ {
+        try_files $uri =404;
+        expires 1d;
+    }
+    location = /api/method/login {
+        limit_req zone=daymark_login burst=50 nodelay;
+        proxy_pass http://daymark_web;
+        proxy_set_header Host school.example.invalid;
+        proxy_set_header X-Frappe-Site-Name school.example.invalid;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-For $remote_addr;
+    }
+    location / {
+        proxy_pass http://daymark_web;
+        proxy_read_timeout 120s;
+        proxy_set_header Host school.example.invalid;
+        proxy_set_header X-Frappe-Site-Name school.example.invalid;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-For $remote_addr;
+    }
+    # Private files always pass through the authenticated Frappe permission path.
+    # Do not add a public filesystem alias for /private/.
+}

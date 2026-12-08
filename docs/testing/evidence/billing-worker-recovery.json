@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-01T09:23:30.066019+00:00",
+  "seconds": 57.959,
+  "site": "daymark-test.localhost",
+  "checks": [
+    "SIGKILL after native invoice/GL submission before transaction commit",
+    "database connection rollback leaves no invoice, charge or GL",
+    "durable Running job survives process death",
+    "fresh worker recovers expired lease and posts one obligation",
+    "replay leaves one invoice, one charge and two balanced GL rows"
+  ],
+  "limitations": [
+    "Only the isolated test queue was stopped.",
+    "Synthetic lease timestamp advanced instead of waiting ten minutes.",
+    "No external payment or messaging provider involved."
+  ]
+}

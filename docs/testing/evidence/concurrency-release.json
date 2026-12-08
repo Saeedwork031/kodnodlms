@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "measured_at": "2026-12-01T10:57:24.113170+00:00",
+  "site": "daymark-test.localhost",
+  "schedule_responses": [
+    {
+      "status": 200,
+      "ok": true,
+      "code": null
+    },
+    {
+      "status": 409,
+      "ok": false,
+      "code": "CONFLICT"
+    }
+  ],
+  "sync_responses": [
+    {
+      "status": 200,
+      "ok": true,
+      "code": null
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "code": null
+    }
+  ],
+  "credit_responses": [
+    {
+      "status": 200,
+      "ok": true,
+      "code": null
+    },
+    {
+      "status": 409,
+      "ok": false,
+      "code": "CONFLICT"
+    }
+  ],
+  "leave_responses": [
+    {
+      "status": 409,
+      "ok": false,
+      "code": "CONFLICT"
+    },
+    {
+      "status": 200,
+      "ok": true,
+      "code": null
+    }
+  ],
+  "reconciliation": {
+    "native_schedules": 1,
+    "lesson_records": 1,
+    "native_learning_enrollments": 1,
+    "course_mappings": 1,
+    "credit_allocations": 1,
+    "fee_outstanding": "1600.0",
+    "credit_outstanding": "-500.0",
+    "leave_requests": 1,
+    "reserved_leave_days": 1.5
+  },
+  "limitations": [
+    "Two simultaneous real HTTP requests per case; this is consistency verification, not a capacity benchmark."
+  ]
+}

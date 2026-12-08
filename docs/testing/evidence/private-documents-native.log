@@ -1,0 +1,14 @@
+Command: bench --site daymark-test.localhost run-tests --module daymark.tests.test_private_documents
+Site: disposable, synthetic, muted daymark-test.localhost
+Measured: 2026-12-01T09:44:35.493511+00:00
+
+test_private_documents
+test_imported_students_do_not_receive_new_admission_plan_or_document_block
+test_invalid_and_oversized_content_never_creates_completed_document
+test_personnel_files_are_available_to_hr_and_not_employee_classroom_role
+test_private_images_are_sanitized_and_denied_after_scope_revocation
+test_required_image_and_automatic_fee_plan_are_atomic_and_bform_stays_pending
+
+Ran 5 tests in 13.351s
+OK
+

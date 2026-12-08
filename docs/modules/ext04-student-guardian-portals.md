@@ -1,0 +1,15 @@
+# EXT04 Student and guardian portals
+
+- **Purpose:** Student and guardian portals in the unified school workspace.
+- **Source and status:** `EXT04` in [the supplied requirements](../requirements-master.md). IMPLEMENTED local workflows; tested scenarios and unresolved companions are listed individually. Original private SOP/Library/HTML sources are not claimed as reviewed.
+- **Roles:** Student sees their own linked identity; guardian sees separately verified linked children. The service authorizes the child before consulting personal/financial rows; revocation takes effect on the next server request.
+- **Workflow:** Sign in → select an explicitly verified child → read that child’s native invoices/receipts, submitted attendance, assigned published learning, homework summaries, timetable and released exam results.
+- **Data:** Native records remain authoritative; Student User and Guardian Link are separate verified campus mappings. Payer allocations retain per-student identity. [Ownership and constraints](../architecture/entity-ownership.md).
+- **Backend:** `daymark/portals; daymark/identity`. Strict Pydantic commands, scoped authorization, idempotency fingerprints, savepoint rollback, optimistic revisions/row locks where needed, audit and outbox. [Endpoint catalog](../api/catalog.md).
+- **Frontend:** `frontend/src/features/portals · /portal`. Shared typed resource/command adapters, loading/empty/error handling, in-memory drafts and campus/session scope. Use the route navigation rather than native Desk.
+- **Integrations:** Supported native document operations; no upstream source edits or second accounting/learning database. External messaging/payment providers remain unconfigured.
+- **Business rules:** Child authorization precedes record queries. Native finance and released report snapshots remain authoritative. Unreleased results were absent from the student portal in the browser.
+- **Tests:** 8 linked native methods across 4 indexed cases; [case-specific fixtures, steps, assertions and limits](../testing/ext04-student-guardian-portals.md). [Executable test catalog](../testing/test-catalog.md).
+- **Manual verification:** Use the synthetic local school and corresponding role; save a change, reload, sign out/in, then confirm the persisted result. See [verification](../testing/verification.md) and [learning browser evidence](../testing/learning-homework-browser.md) for exact executed steps.
+- **Operations:** Private resources clear after denied refresh, logout or scope fingerprint change. Visible pages revalidate every 30 seconds and on focus/visibility; server authorization applies immediately to every request. The two-child mobile browser journey covers switching balances, relationship revocation and clearing the open page. Full screen-reader, printed exports and an approved graduated-student retention policy remain unverified.
+- **Evidence:** [Latest release commands/results/source checkpoint](../testing/verification.md), [native release log](../testing/evidence/native-release.log), and [case evidence](../testing/ext04-student-guardian-portals.md). Do not infer all-case acceptance from the native suite count.

@@ -1,0 +1,5 @@
+Command: bench --site daymark-test.localhost run-tests --module daymark.tests.test_attendance
+Synthetic native transactions.
+
+Ran 11 tests in 4.535s
+OK

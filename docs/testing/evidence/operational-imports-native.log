@@ -1,0 +1,15 @@
+Command: bench --site daymark-test.localhost run-tests --module daymark.tests.test_operational_imports
+Site: disposable, synthetic, muted daymark-test.localhost
+Measured: 2026-12-01T09:39:58.677016+00:00
+
+test_operational_imports
+test_opening_approver_is_independent_and_limit_covers_whole_batch
+test_opening_independent_approval_posts_once_and_balances_native_ledger
+test_opening_uncommitted_chunk_rolls_back_and_revoked_creator_pauses
+test_staff_and_finance_import_rows_remain_separately_authorized
+test_staff_closed_month_and_duplicate_workday_cannot_be_imported
+test_staff_dry_run_rejects_bad_rows_and_retries_without_duplicate_days
+
+Ran 6 tests in 17.388s
+OK
+

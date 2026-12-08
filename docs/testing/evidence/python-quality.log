@@ -1,0 +1,6 @@
+
+> daymark@ lint:python <daymark>
+> python3 scripts/check.py python
+
+All checks passed!
+498 files already formatted

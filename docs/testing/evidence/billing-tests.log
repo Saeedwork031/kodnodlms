@@ -1,0 +1,20 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_billing, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): <workspace>/work/frappe-bench/logs/frappe.testing.log
+
+Running 4 integration tests for daymark
+
+daymark.tests.test_billing.TestBilling
+  ▸ <workspace>/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_existing_student_cannot_acquire_admission_fee_via_client_flag
+    ✔  test_new_admission_is_billed_once_and_item_discount_is_respected
+    ✔  test_stale_preview_and_ambiguous_midmonth_policy_are_rejected_atomically
+    ✔  test_supplemental_batch_is_allowed_without_rebilling_prior_students
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 3.162s
+
+OK

@@ -1,0 +1,76 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Fee Policy Line",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 1,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "item",
+    "label",
+    "amount",
+    "frequency",
+    "billable_months",
+    "discountable",
+    "category",
+    "waivable"
+  ],
+  "fields": [
+    {
+      "fieldname": "item",
+      "label": "Item",
+      "fieldtype": "Link",
+      "options": "Item",
+      "reqd": 1
+    },
+    {
+      "fieldname": "label",
+      "label": "Label",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "amount",
+      "label": "Amount",
+      "fieldtype": "Currency",
+      "reqd": 1
+    },
+    {
+      "fieldname": "frequency",
+      "label": "Frequency",
+      "fieldtype": "Select",
+      "options": "Monthly\nAdmission\nAnnual",
+      "reqd": 1
+    },
+    {
+      "fieldname": "billable_months",
+      "label": "Billable Months",
+      "fieldtype": "Data",
+      "default": "1,2,3,4,5,6,7,8,9,10,11,12"
+    },
+    {
+      "fieldname": "discountable",
+      "label": "Discountable",
+      "fieldtype": "Check",
+      "default": "1"
+    },
+    {
+      "fieldname": "category",
+      "label": "Category",
+      "fieldtype": "Select",
+      "options": "Fee\nSecurity",
+      "default": "Fee"
+    },
+    {
+      "fieldname": "waivable",
+      "label": "Waivable",
+      "fieldtype": "Check"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": []
+}

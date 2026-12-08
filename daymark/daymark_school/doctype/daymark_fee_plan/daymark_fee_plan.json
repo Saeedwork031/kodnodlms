@@ -1,0 +1,128 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Fee Plan",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "student",
+    "policy",
+    "effective_from",
+    "effective_to",
+    "discount_percent",
+    "discount_reason",
+    "discount_kind",
+    "sibling",
+    "staff_parent",
+    "waived_items",
+    "supersedes",
+    "revision",
+    "approved_by",
+    "admission_charge_paid"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "student",
+      "label": "Student",
+      "fieldtype": "Link",
+      "options": "Student",
+      "reqd": 1
+    },
+    {
+      "fieldname": "policy",
+      "label": "Policy",
+      "fieldtype": "Link",
+      "options": "Daymark Fee Policy",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_from",
+      "label": "Effective From",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_to",
+      "label": "Effective To",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "discount_percent",
+      "label": "Discount Percent",
+      "fieldtype": "Percent"
+    },
+    {
+      "fieldname": "discount_reason",
+      "label": "Discount Reason",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "discount_kind",
+      "label": "Discount Kind",
+      "fieldtype": "Select",
+      "options": "Manual\nSibling\nStaff",
+      "default": "Manual"
+    },
+    {
+      "fieldname": "sibling",
+      "label": "Sibling",
+      "fieldtype": "Link",
+      "options": "Student"
+    },
+    {
+      "fieldname": "staff_parent",
+      "label": "Staff Parent",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "waived_items",
+      "label": "Waived Items",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "supersedes",
+      "label": "Supersedes",
+      "fieldtype": "Link",
+      "options": "Daymark Fee Plan"
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "admission_charge_paid",
+      "label": "Admission Charge Paid",
+      "fieldtype": "Check"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+
+> daymark@ build <daymark>
+> pnpm -C frontend build
+
+
+> @daymark/frontend@0.1.0 build <daymark>/frontend
+> vue-tsc --noEmit && vite build
+
+vite v8.4.0 building client environment for production...
+transforming...
+✓ 3026 modules transformed.
+rendering chunks...
+computing gzip size...
+../daymark/public/frontend/index.html                                              0.46 kB │ gzip:  0.30 kB
+../daymark/public/frontend/assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2     10.25 kB
+../daymark/public/frontend/assets/inter-greek-ext-wght-normal-DlzME5K_.woff2      11.23 kB
+../daymark/public/frontend/assets/inter-cyrillic-wght-normal-DqGufNeO.woff2       18.74 kB
+../daymark/public/frontend/assets/inter-greek-wght-normal-CkhJZR-_.woff2          18.99 kB
+../daymark/public/frontend/assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2   25.96 kB
+../daymark/public/frontend/assets/inter-latin-wght-normal-Dx4kXJAl.woff2          48.25 kB
+../daymark/public/frontend/assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2      85.06 kB
+../daymark/public/frontend/assets/RecordSelect-SgN_kcpR.css                        0.17 kB │ gzip:  0.12 kB
+../daymark/public/frontend/assets/index-ChoIgBgb.css                              42.64 kB │ gzip: 10.13 kB
+../daymark/public/frontend/assets/check-Cuw58OXc.js                                0.11 kB │ gzip:  0.13 kB
+../daymark/public/frontend/assets/arrow-right-Dfk5RrNy.js                          0.15 kB │ gzip:  0.15 kB
+../daymark/public/frontend/assets/arrow-up-right-BUpMyr4b.js                       0.15 kB │ gzip:  0.15 kB
+../daymark/public/frontend/assets/clock-3-DDrwSRGu.js                              0.15 kB │ gzip:  0.15 kB
+../daymark/public/frontend/assets/search-Bu1zM8ww.js                               0.16 kB │ gzip:  0.16 kB
+../daymark/public/frontend/assets/download-C-xlU5D9.js                             0.21 kB │ gzip:  0.19 kB
+../daymark/public/frontend/assets/image-CcP_B918.js                                0.39 kB │ gzip:  0.29 kB
+../daymark/public/frontend/assets/useCommand-CdpODyaI.js                           0.57 kB │ gzip:  0.42 kB
+../daymark/public/frontend/assets/NoAccessPage-DMn1kbvS.js                         0.75 kB │ gzip:  0.47 kB
+../daymark/public/frontend/assets/RequestState-CQEuNmlC.js                         1.31 kB │ gzip:  0.68 kB
+../daymark/public/frontend/assets/PayslipsPage-CccuyOkv.js                         1.87 kB │ gzip:  0.91 kB
+../daymark/public/frontend/assets/SupportPage-Jmr-acRC.js                          2.04 kB │ gzip:  1.05 kB
+../daymark/public/frontend/assets/LoginPage-DM_xnRwc.js                            2.26 kB │ gzip:  1.20 kB
+../daymark/public/frontend/assets/RecoverPage-BxUxqN2e.js                          2.26 kB │ gzip:  1.10 kB
+../daymark/public/frontend/assets/HomeworkPage-DAyk3DRx.js                         2.27 kB │ gzip:  1.18 kB
+../daymark/public/frontend/assets/AcceptPage-B_F_-R7J.js                           2.52 kB │ gzip:  1.27 kB
+../daymark/public/frontend/assets/RecordSelect-BumhHyQ-.js                         2.53 kB │ gzip:  1.22 kB
+../daymark/public/frontend/assets/FleetPage-CjhuZoSz.js                            2.86 kB │ gzip:  1.44 kB
+../daymark/public/frontend/assets/OverviewPage-CVWH2ff-.js                         3.34 kB │ gzip:  1.49 kB
+../daymark/public/frontend/assets/ReportsPage-DspJpGuX.js                          3.61 kB │ gzip:  1.69 kB
+../daymark/public/frontend/assets/documents-VOAQQnm0.js                            3.69 kB │ gzip:  1.75 kB
+../daymark/public/frontend/assets/CoursesPage-BHorNYns.js                          3.87 kB │ gzip:  1.79 kB
+../daymark/public/frontend/assets/RequestPage-B_hFN-t8.js                          4.11 kB │ gzip:  1.68 kB
+../daymark/public/frontend/assets/OperationsPage-Dx6B-yrD.js                       4.82 kB │ gzip:  1.94 kB
+../daymark/public/frontend/assets/SalesPage-BQXIR-xt.js                            4.86 kB │ gzip:  2.11 kB
+../daymark/public/frontend/assets/StudentsPage-DxfdYdCd.js                         4.95 kB │ gzip:  2.14 kB
+../daymark/public/frontend/assets/SetupPage-CW9RW7rC.js                            5.10 kB │ gzip:  2.22 kB
+../daymark/public/frontend/assets/PacksPage-CfIoRs7Z.js                            5.12 kB │ gzip:  2.16 kB
+../daymark/public/frontend/assets/ReportPage-DJmXKKU2.js                           5.16 kB │ gzip:  2.14 kB
+../daymark/public/frontend/assets/MonthlyPage-C3mstpof.js                          5.63 kB │ gzip:  2.26 kB
+../daymark/public/frontend/assets/InboxPage-XrBSN5uY.js                            5.77 kB │ gzip:  2.30 kB
+../daymark/public/frontend/assets/NewQuizPage-Cy6nDLc5.js                          5.79 kB │ gzip:  2.27 kB
+../daymark/public/frontend/assets/QuizPage-CSndiUDX.js                             6.01 kB │ gzip:  2.53 kB
+../daymark/public/frontend/assets/ImportPage-DOYwDDk6.js                           6.03 kB │ gzip:  2.34 kB
+../daymark/public/frontend/assets/NewHomeworkPage-CVdzavXo.js                      6.12 kB │ gzip:  2.57 kB
+../daymark/public/frontend/assets/VehiclePage-CICuRaZD.js                          6.48 kB │ gzip:  2.38 kB
+../daymark/public/frontend/assets/EmployeePage-DaHJkHWK.js                         6.57 kB │ gzip:  2.38 kB
+../daymark/public/frontend/assets/SalePage-EwSmX1_v.js                             6.74 kB │ gzip:  2.49 kB
+../daymark/public/frontend/assets/StaffAttendancePage-C--jwFzL.js                  6.84 kB │ gzip:  2.52 kB
+../daymark/public/frontend/assets/ServicePage-DA1pRX4z.js                          7.19 kB │ gzip:  2.75 kB
+../daymark/public/frontend/assets/PayrollRunPage-D2SG_o5x.js                       7.24 kB │ gzip:  2.59 kB
+../daymark/public/frontend/assets/LeavePage-AxqadMzJ.js                            7.26 kB │ gzip:  2.69 kB
+../daymark/public/frontend/assets/FleetForm-Dqiwo0Mx.js                            7.56 kB │ gzip:  2.29 kB
+../daymark/public/frontend/assets/FinanceSetupPage-BPkbnOB3.js                     7.63 kB │ gzip:  2.70 kB
+../daymark/public/frontend/assets/CoursePage-DIVtR-h4.js                           7.76 kB │ gzip:  3.02 kB
+../daymark/public/frontend/assets/PortalPage-CJTp4j_Z.js                           7.79 kB │ gzip:  2.76 kB
+../daymark/public/frontend/assets/ImportsPage-D5H-65LF.js                          8.11 kB │ gzip:  3.43 kB
+../daymark/public/frontend/assets/HomeworkDetailPage-CLT3BGJ6.js                   8.35 kB │ gzip:  3.33 kB
+../daymark/public/frontend/assets/ExamPage-Bgb-jfP-.js                             8.94 kB │ gzip:  3.19 kB
+../daymark/public/frontend/assets/ExamsPage-C0QBVLPS.js                            9.00 kB │ gzip:  2.96 kB
+../daymark/public/frontend/assets/EmployeesPage-BoclDTk5.js                        9.06 kB │ gzip:  3.06 kB
+../daymark/public/frontend/assets/PurchasesPage-BQUVromn.js                        9.11 kB │ gzip:  3.34 kB
+../daymark/public/frontend/assets/PurchasePage-DJ6dHMqi.js                         9.40 kB │ gzip:  3.17 kB
+../daymark/public/frontend/assets/AccessPage-Cc6NHkgD.js                           9.58 kB │ gzip:  3.39 kB
+../daymark/public/frontend/assets/SchedulePage-CWfzrju6.js                        12.31 kB │ gzip:  3.76 kB
+../daymark/public/frontend/assets/FeesPage-juSvR5Az.js                            13.33 kB │ gzip:  4.53 kB
+../daymark/public/frontend/assets/AcademicsPage-D0vb44N3.js                       13.71 kB │ gzip:  4.05 kB
+../daymark/public/frontend/assets/AccountingPage-4aPuVSJJ.js                      15.41 kB │ gzip:  4.60 kB
+../daymark/public/frontend/assets/PayrollPage-Dsx0ojhp.js                         15.61 kB │ gzip:  4.60 kB
+../daymark/public/frontend/assets/AdmissionsPage-1OmcphVu.js                      16.74 kB │ gzip:  5.33 kB
+../daymark/public/frontend/assets/StudentPage-DHDt_DP7.js                         17.17 kB │ gzip:  5.29 kB
+../daymark/public/frontend/assets/InventoryPage-BMLLdGRO.js                       19.14 kB │ gzip:  5.85 kB
+../daymark/public/frontend/assets/TransportPage-dTEKTTo5.js                       20.14 kB │ gzip:  5.77 kB
+../daymark/public/frontend/assets/PoliciesPage-Bc8iUGoX.js                        21.74 kB │ gzip:  6.34 kB
+../daymark/public/frontend/assets/AttendancePage-DGKxUSkj.js                      80.11 kB │ gzip: 31.38 kB
+../daymark/public/frontend/assets/index-Bv6Nd6G6.js                              134.49 kB │ gzip: 50.65 kB
+
+✓ built in 1.55s

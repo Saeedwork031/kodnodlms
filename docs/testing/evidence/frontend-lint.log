@@ -1,0 +1,9 @@
+
+> daymark@ lint <daymark>
+> pnpm -C frontend lint && python3 scripts/check_architecture.py
+
+
+> @daymark/frontend@0.1.0 lint <daymark>/frontend
+> eslint src
+
+Architecture boundaries passed: shared/feature direction, public feature imports, API write separation.

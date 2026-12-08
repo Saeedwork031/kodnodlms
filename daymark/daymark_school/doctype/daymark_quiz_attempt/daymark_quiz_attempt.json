@@ -1,0 +1,128 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Quiz Attempt",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "quiz_link",
+    "student",
+    "member",
+    "attempt_number",
+    "started_at",
+    "deadline",
+    "state",
+    "revision",
+    "answers",
+    "native_submission",
+    "score",
+    "maximum_score",
+    "percentage",
+    "passed"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "quiz_link",
+      "label": "Quiz Link",
+      "fieldtype": "Link",
+      "options": "Daymark Quiz",
+      "reqd": 1
+    },
+    {
+      "fieldname": "student",
+      "label": "Student",
+      "fieldtype": "Link",
+      "options": "Student",
+      "reqd": 1
+    },
+    {
+      "fieldname": "member",
+      "label": "Member",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "attempt_number",
+      "label": "Attempt Number",
+      "fieldtype": "Int",
+      "reqd": 1
+    },
+    {
+      "fieldname": "started_at",
+      "label": "Started At",
+      "fieldtype": "Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "deadline",
+      "label": "Deadline",
+      "fieldtype": "Datetime",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Started\nSubmitted\nExpired",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "answers",
+      "label": "Answers",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "native_submission",
+      "label": "Native Submission",
+      "fieldtype": "Link",
+      "options": "LMS Quiz Submission"
+    },
+    {
+      "fieldname": "score",
+      "label": "Score",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "maximum_score",
+      "label": "Maximum Score",
+      "fieldtype": "Int"
+    },
+    {
+      "fieldname": "percentage",
+      "label": "Percentage",
+      "fieldtype": "Float"
+    },
+    {
+      "fieldname": "passed",
+      "label": "Passed",
+      "fieldtype": "Check"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

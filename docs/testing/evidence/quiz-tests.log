@@ -1,0 +1,21 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_quizzes, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): <workspace>/work/frappe-bench/logs/frappe.testing.log
+
+Running 5 integration tests for daymark
+
+daymark.tests.test_quizzes.TestQuizzes
+  ▸ <workspace>/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_answer_keys_are_absent_and_bank_is_denied_to_students
+    ✔  test_changed_revision_foreign_questions_and_forged_choices_are_rejected
+    ✔  test_native_scoring_retry_and_learning_completion
+    ✔  test_server_deadline_expires_attempt_without_accepting_late_answers
+    ✔  test_wrong_answer_is_scored_zero_and_does_not_complete_lesson
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.214s
+
+OK

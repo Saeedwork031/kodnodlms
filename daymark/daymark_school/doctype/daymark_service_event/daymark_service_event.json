@@ -1,0 +1,57 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Service Event",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "operator_reference",
+    "fingerprint",
+    "previous",
+    "result",
+    "reason"
+  ],
+  "fields": [
+    {
+      "fieldname": "operator_reference",
+      "label": "Operator Reference",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "fingerprint",
+      "label": "Fingerprint",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "previous",
+      "label": "Previous",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "result",
+      "label": "Result",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

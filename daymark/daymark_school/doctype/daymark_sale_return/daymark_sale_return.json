@@ -1,0 +1,70 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Sale Return",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "sale",
+    "delivery_return",
+    "credit_note",
+    "reason",
+    "posted_by"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "sale",
+      "label": "Sale",
+      "fieldtype": "Link",
+      "options": "Daymark Sale",
+      "reqd": 1
+    },
+    {
+      "fieldname": "delivery_return",
+      "label": "Delivery Return",
+      "fieldtype": "Link",
+      "options": "Delivery Note",
+      "reqd": 1
+    },
+    {
+      "fieldname": "credit_note",
+      "label": "Credit Note",
+      "fieldtype": "Link",
+      "options": "Sales Invoice",
+      "reqd": 1
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    },
+    {
+      "fieldname": "posted_by",
+      "label": "Posted By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Stock and commerce browser verification
+
+- **Environment:** 2026-12-01, local synthetic `daymark.localhost`, Vue at `127.0.0.1:5177/daymark`, pinned seven-app Frappe bench. No real supplier order, external payment, email or message was sent.
+- **Accounts:** `owner@daymark.test` (Ayesha Khan), `procurement@daymark.test` (Raza Ali). Passwords stay in the private local credentials file outside the repository.
+- **Warehouse:** Owner configured the Lahore campus store with the approved Stock Adjustment expense account. Native warehouse: `School store · d2553a - CDA`.
+- **Catalog:** Owner created Book A (selling 3,500), Book B (500) and Notebook (300). Initial quantities were zero. Company catalog permissions remain server-enforced.
+- **Pack:** Owner approved GRADE-7 version 1 with one A, one B and two notebooks; the saved card showed PKR 4,600.
+- **Request:** Procurement signed in and requested ten sets at supplier unit costs 2,000 / 300 / 200. The corrected form showed 10 A, 10 B and 20 notebooks. A regression test verifies quantity changes preserve entered costs. Request `ekkbp0ij02` was Pending; procurement had no approval control.
+- **Independent approval:** Owner signed in, reviewed the stated PKR 27,000 budget, and approved native order `PUR-ORD-2026-00001`.
+- **Receipt:** Posted `MAT-PRE-2026-00001` with 10 A, 10 B and 20 notebooks. Source receipt rows and remaining quantities appeared in the workspace.
+- **Supplier return:** Posted `MAT-PRE-2026-00002` for one A, one B and two notebooks before invoicing. Net eligible quantities became 9 / 9 / 18.
+- **Supplier invoice:** Recorded `DEMO-SUP-001`, native `ACC-PINV-2026-00001`, for 9 / 9 / 18 at original costs. Payable was PKR 24,300.
+- **Supplier settlement:** Recorded synthetic cash payment `ACC-PAY-2026-00002`. Reload showed the supplier invoice Paid in full, received/returned/invoiced quantities and all four native source events. [Purchase screenshot](evidence/purchase-nine-sets-desktop.jpg).
+- **Student sale:** Owner delivered one pack to Hamza Ahmed; `MAT-DN-2026-00001` and `ACC-SINV-2026-00002` retained the original PKR 4,600 component allocation.
+- **Component return:** Returned Book A only. `MAT-DN-2026-00002` restored one A and credit note `ACC-SINV-2026-00003` provided PKR 3,500 available credit. Book B and notebooks remained sold.
+- **Original sale payment:** Recorded synthetic customer receipt `ACC-PAY-2026-00003` for PKR 4,600 against the original sale; its balance became zero.
+- **Separate tuition:** Posted Hamza's PKR 4,600 charge `DEMO-HAMZA-DEC-4600`, native `ACC-SINV-2026-00004`.
+- **Credit allocation:** Applied the PKR 3,500 Book A credit to that tuition invoice. UI confirmed PKR 1,100 remains due; reload of Fees showed the same value, with zero available return credit. Ayesha's prior PKR 2,000 due remained unchanged. [Fee screenshot](evidence/credit-fee-1100-desktop.jpg).
+- **Cash distinction:** Receipts showed only Hamza's PKR 4,600 and Ayesha's PKR 3,000 customer receipts. The supplier payment and the credit journal did not appear as collections. [Receipt screenshot](evidence/commerce-cash-receipts-desktop.jpg).
+- **Stock reconciliation:** The final store displayed A 9 / PKR 18,000; B 8 / 2,400; notebooks 16 / 3,200. Ten native SLE rows explained the purchase, supplier return, delivery and Book A return. No invoice moved stock a second time. [Stock screenshot](evidence/stock-commerce-desktop.jpg).
+- **Mobile:** Checked the component-return view at 390 × 844. Document width and viewport both measured 390px; data tables scroll within their containers. Restored the default viewport. [Mobile screenshot](evidence/component-return-mobile.jpg).
+- **Browser repairs:** Fixed pack component quantities updating only on a change event; kept costs during quantity changes; made long role navigation scroll while preserving sign-out access; added native stock history and paid supplier summaries; normalized negative zero for display; separated supplier disbursements from student receipts.
+- **Complementary integration:** Six stock tests and six commerce tests use real native documents; the combined suite passed 81 tests. It verifies balanced GL, over-quantity and source/role checks, duplicate supplier bills, separate delivery/invoicing, cross-child denial, replay safety and complete rollback after an injected post-receipt failure.
+- **Limitations:** This is an executed local journey, not full release acceptance. Two-campus browser transfers/count approval, simultaneous HTTP postings, all-role/all-site commerce access, configured urgent exceptions, supplier returns after invoicing, cash refunds, reversal UI and production tax/currency policies remain pending.

@@ -1,0 +1,83 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Private Document",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "kind",
+    "record_name",
+    "category",
+    "file",
+    "state",
+    "uploaded_by",
+    "reason"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "kind",
+      "label": "Kind",
+      "fieldtype": "Select",
+      "options": "Admission\nEmployee",
+      "reqd": 1
+    },
+    {
+      "fieldname": "record_name",
+      "label": "Record Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "category",
+      "label": "Category",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "file",
+      "label": "File",
+      "fieldtype": "Link",
+      "options": "File"
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Active\nRetired",
+      "reqd": 1
+    },
+    {
+      "fieldname": "uploaded_by",
+      "label": "Uploaded By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

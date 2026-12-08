@@ -1,0 +1,75 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark External Identity",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "source_system",
+    "kind",
+    "external_id",
+    "fingerprint",
+    "record_name",
+    "first_batch"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "source_system",
+      "label": "Source System",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "kind",
+      "label": "Kind",
+      "fieldtype": "Select",
+      "options": "Student\nGuardian\nStaff Attendance\nOpening Balances",
+      "reqd": 1
+    },
+    {
+      "fieldname": "external_id",
+      "label": "External Id",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "fingerprint",
+      "label": "Fingerprint",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "record_name",
+      "label": "Record Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "first_batch",
+      "label": "First Batch",
+      "fieldtype": "Link",
+      "options": "Daymark Import Batch",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-01T07:20:45.449062+00:00",
+  "duration_seconds": 1.677,
+  "scope": "daymark-test.localhost / isolated daymark_recovery queue",
+  "checks": [
+    "committed outbox survives killed worker before delivery",
+    "new worker delivers the persisted event",
+    "second delivery attempt creates no duplicate notification",
+    "real refused TCP queue connection marks readiness false",
+    "paused scheduler marks readiness false even with a fresh heartbeat"
+  ],
+  "limitations": [
+    "Queue dependency failure was confined to this process; shared Redis was not stopped.",
+    "External messaging providers remain unconfigured; no provider delivery is claimed."
+  ]
+}

@@ -1,0 +1,6 @@
+Command: pnpm test:integration
+Site: daymark-test.localhost; synthetic and muted
+Checkpoint finished: 2026-12-01T09:56:24.805914+00:00
+
+Ran 173 tests in 322.846s
+OK

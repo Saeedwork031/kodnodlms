@@ -1,0 +1,80 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Vehicle Event",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "vehicle",
+    "vehicle_log",
+    "fuel_cost",
+    "service_cost",
+    "bill_reference",
+    "reason",
+    "recorded_by"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "vehicle",
+      "label": "Vehicle",
+      "fieldtype": "Link",
+      "options": "Vehicle",
+      "reqd": 1
+    },
+    {
+      "fieldname": "vehicle_log",
+      "label": "Vehicle Log",
+      "fieldtype": "Link",
+      "options": "Vehicle Log",
+      "reqd": 1
+    },
+    {
+      "fieldname": "fuel_cost",
+      "label": "Fuel Cost",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "service_cost",
+      "label": "Service Cost",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "bill_reference",
+      "label": "Bill Reference",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    },
+    {
+      "fieldname": "recorded_by",
+      "label": "Recorded By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

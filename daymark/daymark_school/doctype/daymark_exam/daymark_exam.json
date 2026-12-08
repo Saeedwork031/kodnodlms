@@ -1,0 +1,147 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Exam",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "school_class",
+    "assessment_plan",
+    "policy",
+    "title",
+    "teacher",
+    "exam_date",
+    "starts_at",
+    "ends_at",
+    "criteria",
+    "state",
+    "revision",
+    "release_version",
+    "marked_by",
+    "released_by",
+    "review_reason",
+    "attendance_revision"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "school_class",
+      "label": "School Class",
+      "fieldtype": "Link",
+      "options": "Daymark Class",
+      "reqd": 1
+    },
+    {
+      "fieldname": "assessment_plan",
+      "label": "Assessment Plan",
+      "fieldtype": "Link",
+      "options": "Assessment Plan",
+      "reqd": 1
+    },
+    {
+      "fieldname": "policy",
+      "label": "Policy",
+      "fieldtype": "Link",
+      "options": "Daymark Grade Policy",
+      "reqd": 1
+    },
+    {
+      "fieldname": "title",
+      "label": "Title",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "teacher",
+      "label": "Teacher",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "exam_date",
+      "label": "Exam Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "starts_at",
+      "label": "Starts At",
+      "fieldtype": "Time",
+      "reqd": 1
+    },
+    {
+      "fieldname": "ends_at",
+      "label": "Ends At",
+      "fieldtype": "Time",
+      "reqd": 1
+    },
+    {
+      "fieldname": "criteria",
+      "label": "Criteria",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Marking\nReview\nReleased",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "release_version",
+      "label": "Release Version",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "marked_by",
+      "label": "Marked By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "released_by",
+      "label": "Released By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "review_reason",
+      "label": "Review Reason",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "attendance_revision",
+      "label": "Attendance Revision",
+      "fieldtype": "Int",
+      "default": "0"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

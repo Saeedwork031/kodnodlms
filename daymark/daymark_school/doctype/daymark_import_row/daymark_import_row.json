@@ -1,0 +1,105 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Import Row",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "batch",
+    "row_number",
+    "external_id",
+    "normalized_data",
+    "fingerprint",
+    "state",
+    "error",
+    "student",
+    "application",
+    "record_type",
+    "record_name"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "batch",
+      "label": "Batch",
+      "fieldtype": "Link",
+      "options": "Daymark Import Batch",
+      "reqd": 1
+    },
+    {
+      "fieldname": "row_number",
+      "label": "Row Number",
+      "fieldtype": "Int",
+      "reqd": 1
+    },
+    {
+      "fieldname": "external_id",
+      "label": "External Id",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "normalized_data",
+      "label": "Normalized Data",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "fingerprint",
+      "label": "Fingerprint",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Ready\nAccepted\nSkipped\nRejected",
+      "reqd": 1
+    },
+    {
+      "fieldname": "error",
+      "label": "Error",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "student",
+      "label": "Student",
+      "fieldtype": "Link",
+      "options": "Student"
+    },
+    {
+      "fieldname": "application",
+      "label": "Application",
+      "fieldtype": "Link",
+      "options": "Daymark Admission"
+    },
+    {
+      "fieldname": "record_type",
+      "label": "Record Type",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "record_name",
+      "label": "Record Name",
+      "fieldtype": "Data"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

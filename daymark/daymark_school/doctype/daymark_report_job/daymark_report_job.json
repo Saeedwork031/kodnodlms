@@ -1,0 +1,91 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Report Job",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "query",
+    "state",
+    "requested_by",
+    "lease",
+    "started_at",
+    "completed_at",
+    "summary",
+    "result_file",
+    "last_error"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "query",
+      "label": "Query",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Queued\nRunning\nCompleted\nCancelled\nFailed",
+      "reqd": 1
+    },
+    {
+      "fieldname": "requested_by",
+      "label": "Requested By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "lease",
+      "label": "Lease",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "started_at",
+      "label": "Started At",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "completed_at",
+      "label": "Completed At",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "summary",
+      "label": "Summary",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "result_file",
+      "label": "Result File",
+      "fieldtype": "Link",
+      "options": "File"
+    },
+    {
+      "fieldname": "last_error",
+      "label": "Last Error",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

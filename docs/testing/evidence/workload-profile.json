@@ -1,0 +1,256 @@
+{
+  "measured_at": "2026-12-01T08:00:27.823058+00:00",
+  "profile": "group",
+  "attendance_rows": 40,
+  "attendance_in_process": {
+    "duration_seconds": 0.361,
+    "query_count": 420,
+    "query_milliseconds": 54.01,
+    "by_operation": [
+      {
+        "operation": "SELECT tabStudent Attendance",
+        "count": 160,
+        "milliseconds": 20.63
+      },
+      {
+        "operation": "SELECT tabStudent",
+        "count": 82,
+        "milliseconds": 8.74
+      },
+      {
+        "operation": "UPDATE tabStudent Attendance",
+        "count": 40,
+        "milliseconds": 5.75
+      },
+      {
+        "operation": "INSERT tabStudent Attendance",
+        "count": 40,
+        "milliseconds": 5.56
+      },
+      {
+        "operation": "INSERT tabDaymark Register Entry",
+        "count": 40,
+        "milliseconds": 4.43
+      },
+      {
+        "operation": "SELECT tabDocType",
+        "count": 14,
+        "milliseconds": 1.7
+      },
+      {
+        "operation": "SELECT tabDaymark Class",
+        "count": 6,
+        "milliseconds": 0.8
+      },
+      {
+        "operation": "INSERT tabVersion",
+        "count": 1,
+        "milliseconds": 0.74
+      },
+      {
+        "operation": "SELECT tabDaymark Enrollment",
+        "count": 2,
+        "milliseconds": 0.46
+      },
+      {
+        "operation": "SELECT tabDaymark Teaching Assignment",
+        "count": 3,
+        "milliseconds": 0.46
+      },
+      {
+        "operation": "SELECT tabDaymark Campus",
+        "count": 4,
+        "milliseconds": 0.38
+      },
+      {
+        "operation": "SELECT tabDaymark Campus Membership",
+        "count": 2,
+        "milliseconds": 0.38
+      },
+      {
+        "operation": "SELECT tabDaymark Lesson",
+        "count": 3,
+        "milliseconds": 0.33
+      },
+      {
+        "operation": "SELECT tabDaymark Register Entry",
+        "count": 1,
+        "milliseconds": 0.33
+      },
+      {
+        "operation": "UPDATE tabDaymark Command",
+        "count": 1,
+        "milliseconds": 0.3
+      },
+      {
+        "operation": "SELECT tabDaymark Register",
+        "count": 3,
+        "milliseconds": 0.29
+      },
+      {
+        "operation": "INSERT tabDaymark Command",
+        "count": 1,
+        "milliseconds": 0.28
+      },
+      {
+        "operation": "INSERT tabDaymark Audit Event",
+        "count": 1,
+        "milliseconds": 0.25
+      },
+      {
+        "operation": "SELECT tabAcademic Year",
+        "count": 2,
+        "milliseconds": 0.24
+      },
+      {
+        "operation": "SELECT tabDaymark Command",
+        "count": 2,
+        "milliseconds": 0.23
+      },
+      {
+        "operation": "SELECT tabHoliday",
+        "count": 1,
+        "milliseconds": 0.22
+      },
+      {
+        "operation": "SELECT tabDaymark Employee Profile",
+        "count": 2,
+        "milliseconds": 0.22
+      },
+      {
+        "operation": "INSERT tabDaymark Register",
+        "count": 1,
+        "milliseconds": 0.2
+      },
+      {
+        "operation": "SELECT tabUser",
+        "count": 1,
+        "milliseconds": 0.18
+      },
+      {
+        "operation": "SELECT tabStudent Group",
+        "count": 1,
+        "milliseconds": 0.17
+      },
+      {
+        "operation": "INSERT tabDaymark Outbox",
+        "count": 1,
+        "milliseconds": 0.15
+      },
+      {
+        "operation": "UPDATE tabDaymark Campus",
+        "count": 1,
+        "milliseconds": 0.14
+      },
+      {
+        "operation": "SELECT tabDaymark Outbox",
+        "count": 1,
+        "milliseconds": 0.13
+      },
+      {
+        "operation": "SELECT tabHoliday List",
+        "count": 1,
+        "milliseconds": 0.12
+      },
+      {
+        "operation": "SELECT tabProgram",
+        "count": 1,
+        "milliseconds": 0.11
+      },
+      {
+        "operation": "SAVEPOINT ",
+        "count": 1,
+        "milliseconds": 0.07
+      }
+    ]
+  },
+  "monthly_report_in_process": {
+    "duration_seconds": 0.3917,
+    "query_count": 286,
+    "query_milliseconds": 163.31,
+    "by_operation": [
+      {
+        "operation": "SELECT tabDaymark Enrollment",
+        "count": 20,
+        "milliseconds": 99.47
+      },
+      {
+        "operation": "SELECT tabHoliday",
+        "count": 20,
+        "milliseconds": 14.23
+      },
+      {
+        "operation": "SELECT tabDaymark Class",
+        "count": 20,
+        "milliseconds": 11.28
+      },
+      {
+        "operation": "SELECT tabDaymark Register Entry",
+        "count": 20,
+        "milliseconds": 10.02
+      },
+      {
+        "operation": "SELECT tabDaymark Campus",
+        "count": 60,
+        "milliseconds": 8.28
+      },
+      {
+        "operation": "SELECT tabDaymark Register",
+        "count": 20,
+        "milliseconds": 3.79
+      },
+      {
+        "operation": "SELECT tabAcademic Year",
+        "count": 20,
+        "milliseconds": 3.1
+      },
+      {
+        "operation": "SELECT tabHoliday List",
+        "count": 20,
+        "milliseconds": 2.86
+      },
+      {
+        "operation": "SELECT tabDaymark Campus Membership",
+        "count": 20,
+        "milliseconds": 2.23
+      },
+      {
+        "operation": "SELECT table_name, table_schema",
+        "count": 3,
+        "milliseconds": 2.21
+      },
+      {
+        "operation": "SELECT tabDocType",
+        "count": 23,
+        "milliseconds": 2.08
+      },
+      {
+        "operation": "SELECT tabDaymark Employee Profile",
+        "count": 20,
+        "milliseconds": 1.89
+      },
+      {
+        "operation": "SELECT tabUser",
+        "count": 20,
+        "milliseconds": 1.87
+      }
+    ],
+    "rows": 10500,
+    "campuses": 20,
+    "state_counts": {
+      "Unmarked": 10400,
+      "Submitted": 100
+    }
+  },
+  "real_worker_report": {
+    "state": "Completed",
+    "observed_seconds": 1.044,
+    "queue_delay_seconds": 0.143723,
+    "worker_seconds": 0.782653
+  },
+  "limitations": [
+    "In-process aggregate query profiler; SQL instrumentation adds overhead.",
+    "Actual queued report uses the existing local worker; not a production SLA.",
+    "No raw SQL, parameters, credentials or student records are included."
+  ]
+}

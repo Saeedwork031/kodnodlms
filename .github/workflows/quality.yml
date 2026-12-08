@@ -1,0 +1,65 @@
+name: Daymark quality
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  frontend-and-domain:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.8.0'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: '9.15.9'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14.2'
+      - run: python -m pip install ruff==0.14.14 pydantic==2.12.5
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm format:check
+      - run: ruff check daymark scripts tests
+      - run: ruff format --check daymark scripts tests
+      - run: python -m unittest discover -s tests/unit -v
+      - run: pnpm test:frontend
+      - run: pnpm build
+  native:
+    # Full pinned integration requires an ephemeral operator-managed staging runner.
+    # It never accepts a production site name or external credentials.
+    if: github.event_name == 'push' && vars.DAYMARK_DISPOSABLE_RUNNER == 'enabled'
+    runs-on: [self-hosted, daymark-disposable]
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify disposable bench and pin integrity
+        run: python3 scripts/bootstrap_bench.py "$DAYMARK_BENCH" --verify-only
+      - name: Create a new isolated test site
+        run: |
+          test ! -e "$DAYMARK_BENCH/sites/daymark-test.localhost"
+          test "$(readlink -f "$DAYMARK_BENCH/apps/daymark")" = "$GITHUB_WORKSPACE"
+          cd "$DAYMARK_BENCH/sites"
+          ../env/bin/python "$GITHUB_WORKSPACE/scripts/provision_local_site.py" daymark-test.localhost "$DAYMARK_CI_CREDENTIALS"
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm build
+      - name: Native integration suite
+        run: pnpm test:integration
+      - name: Start isolated local web and job workers
+        run: |
+          cd "$DAYMARK_BENCH/sites"
+          ../env/bin/python "$GITHUB_WORKSPACE/scripts/serve_local.py" > "$RUNNER_TEMP/daymark-web.log" 2>&1 &
+          ../env/bin/python -m frappe.utils.bench_helper frappe worker --queue short,default,long --quiet > "$RUNNER_TEMP/daymark-worker.log" 2>&1 &
+      - name: Prepare new browser fixture
+        run: |
+          cd "$DAYMARK_BENCH/sites"
+          ../env/bin/python "$GITHUB_WORKSPACE/scripts/seed_e2e.py" "$RUNNER_TEMP/daymark-e2e.json"
+      - name: Real backend browser suite
+        env:
+          DAYMARK_E2E_FIXTURE: ${{ runner.temp }}/daymark-e2e.json
+        run: pnpm test:e2e
+      - name: Remove ephemeral credential file
+        if: always()
+        run: rm -f "$RUNNER_TEMP/daymark-e2e.json"

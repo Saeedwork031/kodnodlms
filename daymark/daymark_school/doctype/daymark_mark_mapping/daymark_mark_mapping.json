@@ -1,0 +1,77 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Mark Mapping",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "exam",
+    "criterion_index",
+    "source_type",
+    "source_name",
+    "course_link",
+    "approved_by"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "exam",
+      "label": "Exam",
+      "fieldtype": "Link",
+      "options": "Daymark Exam",
+      "reqd": 1
+    },
+    {
+      "fieldname": "criterion_index",
+      "label": "Criterion Index",
+      "fieldtype": "Int",
+      "reqd": 1
+    },
+    {
+      "fieldname": "source_type",
+      "label": "Source Type",
+      "fieldtype": "Select",
+      "options": "Homework\nQuiz",
+      "reqd": 1
+    },
+    {
+      "fieldname": "source_name",
+      "label": "Source Name",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "course_link",
+      "label": "Course Link",
+      "fieldtype": "Link",
+      "options": "Daymark Course Link",
+      "reqd": 1
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

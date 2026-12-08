@@ -1,0 +1,12 @@
+# Recovery and migration runbook
+
+- Protect database, public/private files, exact code pins and site encryption key together. Retain new target database credentials during recovery; never replace them with the source site's database name/password. Configure encrypted off-site storage and retention before production.
+- Quiesce writes or declare the captured consistency window. Use native backups with file archives and inspect exit status/integrity. A backup file existing is not a verified restore.
+- Restore into a new isolated site with email muted, scheduler paused and network local. Clear copied sessions. Preserve the source encryption key for encrypted application fields. Review outbound configuration before activation.
+- Apply the tested code pins/migrations, compare stable IDs/history, invoice/receipt balances, native GL, stock, salary slips, results and private-file hashes. Verify actual sign-in and independent-site cookie isolation.
+- Run `scripts/restore_drill.py` with bench Python from `bench/sites`: private credential JSON, private backup directory, public evidence JSON, optional `daymark-recovery.localhost` target. Default is `daymark-restore.localhost`. Existing targets are refused. Credential values are never passed on the command line.
+- The 2026-12-01 rehearsal took 70.203 s including backup/migration. All compared synthetic records/files matched; due stayed PKR 4,300. No production recovery-time/data-loss target is agreed. This local measurement does not predict off-site disaster recovery.
+- Before a release, restore the previous version and run migration plus native/HTTP/browser checks. Current migrations were applied repeatedly during implementation; a representative previous production release fixture remains required before claiming full upgrade compatibility.
+- Code rollback does not undo a data migration. Use a reviewed forward fix or known-good backup with explicit reconciliation of later writes. Never repair financial, payroll or stock ledgers through direct table edits.
+- Restart workers/scheduler and inspect durable outbox/import/report state. Preserve command keys and provenance. Use authorized retry/resume; scheduled scans recover lost Redis enqueues. The isolated worker drill uses a separate temporary queue and does not stop shared production workers.
+- Evidence: [restore](../testing/evidence/restore-drill.json), [worker recovery](../testing/evidence/worker-recovery.json). Private backup contents and raw diagnostic logs are excluded from the repository.

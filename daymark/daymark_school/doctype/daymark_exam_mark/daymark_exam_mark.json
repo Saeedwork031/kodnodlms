@@ -1,0 +1,74 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Exam Mark",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "exam",
+    "student",
+    "marks",
+    "comment",
+    "provenance",
+    "marked_by"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "exam",
+      "label": "Exam",
+      "fieldtype": "Link",
+      "options": "Daymark Exam",
+      "reqd": 1
+    },
+    {
+      "fieldname": "student",
+      "label": "Student",
+      "fieldtype": "Link",
+      "options": "Student",
+      "reqd": 1
+    },
+    {
+      "fieldname": "marks",
+      "label": "Marks",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "comment",
+      "label": "Comment",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "provenance",
+      "label": "Provenance",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "marked_by",
+      "label": "Marked By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

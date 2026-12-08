@@ -1,0 +1,11 @@
+daymark.tests.test_transport.TestTransport
+    ✔  test_capacity_duplicate_foreign_scope_and_unavailable_vehicle
+    ✔  test_effective_fares_preserve_invoice_and_native_payroll_history  (4.68s)
+    ✔  test_foreign_rider_fare_approval_and_atomic_billing_failure  (2.09s)
+    ✔  test_guardian_transport_schedule_and_notice_recheck_verified_relationship
+    ✔  test_midmonth_proration_reversal_and_history_guards  (2.72s)
+    ✔  test_replacement_capacity_atomicity_expiry_and_retained_service_history  (3.11s)
+    ✔  test_service_day_fare_segments_and_frozen_source_details  (2.8s)
+    ✔  test_vehicle_costs_odometer_correction_and_driver_history
+Ran 8 tests in 29.957s
+OK

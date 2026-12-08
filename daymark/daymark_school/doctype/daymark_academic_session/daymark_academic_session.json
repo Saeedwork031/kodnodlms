@@ -1,0 +1,82 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Academic Session",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "academic_year",
+    "starts_on",
+    "ends_on",
+    "holiday_list",
+    "working_days",
+    "approved_by",
+    "reason"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "academic_year",
+      "label": "Academic Year",
+      "fieldtype": "Link",
+      "options": "Academic Year",
+      "reqd": 1
+    },
+    {
+      "fieldname": "starts_on",
+      "label": "Starts On",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "ends_on",
+      "label": "Ends On",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "holiday_list",
+      "label": "Holiday List",
+      "fieldtype": "Link",
+      "options": "Holiday List",
+      "reqd": 1
+    },
+    {
+      "fieldname": "working_days",
+      "label": "Working Days",
+      "fieldtype": "JSON"
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "reason",
+      "label": "Reason",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

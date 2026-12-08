@@ -1,0 +1,119 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Register",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "school_class",
+    "academic_year",
+    "school_date",
+    "register_kind",
+    "slot",
+    "state",
+    "course_schedule",
+    "revision",
+    "submitted_by",
+    "submitted_at",
+    "correction_reason",
+    "entries"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "school_class",
+      "label": "School Class",
+      "fieldtype": "Link",
+      "options": "Daymark Class",
+      "reqd": 1
+    },
+    {
+      "fieldname": "academic_year",
+      "label": "Academic Year",
+      "fieldtype": "Link",
+      "options": "Academic Year",
+      "reqd": 1
+    },
+    {
+      "fieldname": "school_date",
+      "label": "School Date",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "register_kind",
+      "label": "Register Kind",
+      "fieldtype": "Select",
+      "options": "Daily\nPeriod\nExam",
+      "reqd": 1,
+      "default": "Daily"
+    },
+    {
+      "fieldname": "slot",
+      "label": "Slot",
+      "fieldtype": "Data",
+      "default": "daily"
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Draft\nSubmitted",
+      "reqd": 1
+    },
+    {
+      "fieldname": "course_schedule",
+      "label": "Course Schedule",
+      "fieldtype": "Link",
+      "options": "Course Schedule"
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "submitted_by",
+      "label": "Submitted By",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "submitted_at",
+      "label": "Submitted At",
+      "fieldtype": "Datetime"
+    },
+    {
+      "fieldname": "correction_reason",
+      "label": "Correction Reason",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "entries",
+      "label": "Entries",
+      "fieldtype": "Table",
+      "options": "Daymark Register Entry",
+      "reqd": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "local_documentation_links": 1533,
+  "module_test_documents": 27,
+  "unique_requirement_cases": 110,
+  "private_value_matches": 0,
+  "source_checkpoint_unchanged": true,
+  "note": "Checks file inclusion, known private credential values, link targets/source line bounds and required case bullets. Does not prove exhaustive secret detection or semantic requirement coverage.",
+  "verified_at": "2026-12-01T11:11:03.319583+00:00"
+}

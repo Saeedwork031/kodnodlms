@@ -1,0 +1,24 @@
+Starting test run with parameters: site=daymark-test.localhost, app=daymark, module=daymark.tests.test_assessments, verbose=False, tests=(), force=False, profile=False, failfast=False, skip_before_tests=False, debug=False, selected_categories=[]
+View detailed logs (using --verbose): <workspace>/work/frappe-bench/logs/frappe.testing.log
+
+Running 8 integration tests for daymark
+
+daymark.tests.test_assessments.TestAssessments
+  ▸ <workspace>/work/frappe-bench/apps/frappe/frappe/utils/redis_wrapper.py:53: V17FrappeDeprecationWarning: This codepath was marked (DATE: 2026-11-20) deprecated for removal (from v17 onwards); note:
+  ▸  `frappe.cache()` is deprecated, use `frappe.cache` instead.
+  ▸ 
+  ▸   deprecation_warning(
+    ✔  test_changed_exam_attendance_requires_another_review
+    ✔  test_changed_formative_score_blocks_review_and_manual_override_needs_reason
+    ✔  test_correction_amends_native_result_and_preserves_released_snapshot
+    ✔  test_foreign_teacher_and_cross_student_portal_read_are_denied
+    ✔  test_mapped_learning_score_retains_provenance_and_requires_independent_release
+    ✔  test_mapping_requires_principal_approval_and_does_not_allow_another_class
+    ✔  test_missing_attendance_out_of_range_marks_and_self_release_are_rejected
+    ✔  test_results_are_private_until_independent_release_and_native_records_reconcile
+
+
+----------------------------------------------------------------------
+Ran 8 tests in 3.827s
+
+OK

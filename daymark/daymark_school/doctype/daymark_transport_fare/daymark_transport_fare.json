@@ -1,0 +1,127 @@
+{
+  "doctype": "DocType",
+  "name": "Daymark Transport Fare",
+  "module": "Daymark School",
+  "custom": 0,
+  "istable": 0,
+  "engine": "InnoDB",
+  "track_changes": 1,
+  "autoname": "hash",
+  "allow_rename": 0,
+  "field_order": [
+    "campus",
+    "route",
+    "stop_code",
+    "rider_kind",
+    "amount",
+    "effective_from",
+    "proration",
+    "billable_months",
+    "due_day",
+    "policy_reference",
+    "state",
+    "revision",
+    "requested_by",
+    "approved_by"
+  ],
+  "fields": [
+    {
+      "fieldname": "campus",
+      "label": "Campus",
+      "fieldtype": "Link",
+      "options": "Daymark Campus",
+      "reqd": 1
+    },
+    {
+      "fieldname": "route",
+      "label": "Route",
+      "fieldtype": "Link",
+      "options": "Daymark Transport Route",
+      "reqd": 1
+    },
+    {
+      "fieldname": "stop_code",
+      "label": "Stop Code",
+      "fieldtype": "Data",
+      "reqd": 1
+    },
+    {
+      "fieldname": "rider_kind",
+      "label": "Rider Kind",
+      "fieldtype": "Select",
+      "options": "Student\nEmployee",
+      "reqd": 1
+    },
+    {
+      "fieldname": "amount",
+      "label": "Amount",
+      "fieldtype": "Currency",
+      "reqd": 1
+    },
+    {
+      "fieldname": "effective_from",
+      "label": "Effective From",
+      "fieldtype": "Date",
+      "reqd": 1
+    },
+    {
+      "fieldname": "proration",
+      "label": "Proration",
+      "fieldtype": "Select",
+      "options": "Calendar Days\nService Days",
+      "reqd": 1
+    },
+    {
+      "fieldname": "billable_months",
+      "label": "Billable Months",
+      "fieldtype": "JSON",
+      "reqd": 1
+    },
+    {
+      "fieldname": "due_day",
+      "label": "Due Day",
+      "fieldtype": "Int",
+      "reqd": 1
+    },
+    {
+      "fieldname": "policy_reference",
+      "label": "Policy Reference",
+      "fieldtype": "Small Text",
+      "reqd": 1
+    },
+    {
+      "fieldname": "state",
+      "label": "State",
+      "fieldtype": "Select",
+      "options": "Pending\nApproved\nRejected",
+      "reqd": 1
+    },
+    {
+      "fieldname": "revision",
+      "label": "Revision",
+      "fieldtype": "Int",
+      "default": "1"
+    },
+    {
+      "fieldname": "requested_by",
+      "label": "Requested By",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1
+    },
+    {
+      "fieldname": "approved_by",
+      "label": "Approved By",
+      "fieldtype": "Link",
+      "options": "User"
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1
+    }
+  ]
+}

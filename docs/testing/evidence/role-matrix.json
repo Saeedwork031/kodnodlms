@@ -1,0 +1,3581 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-01T10:58:54.471188+00:00",
+  "seconds": 8.212,
+  "roles": [
+    "Owner",
+    "Principal",
+    "Coordinator",
+    "Admissions",
+    "Teacher",
+    "Cashier",
+    "Accountant",
+    "Inventory",
+    "Procurement",
+    "HR",
+    "Transport",
+    "Student",
+    "Guardian",
+    "Operator"
+  ],
+  "check_count": 710,
+  "checks": [
+    {
+      "role": "Owner",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "school.classes:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "fees.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "inventory.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "purchasing.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "sales.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "employees.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "payroll.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "fleet.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "transport.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "courses.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "identity.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "search:Student:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "search:Item:own",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "nested-foreign-class",
+      "status": 404
+    },
+    {
+      "role": "Owner",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Owner",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "school.classes:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "fees.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "inventory.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "purchasing.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "sales.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "employees.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "payroll.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "fleet.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "transport.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "courses.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "search:Student:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "search:Item:own",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "nested-foreign-class",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Principal",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Principal",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "school.classes:own",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "inventory.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "purchasing.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "sales.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "fleet.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "transport.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "courses.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "search:Item:own",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "nested-foreign-class",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Coordinator",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Coordinator",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Admissions",
+      "check": "school.classes:own",
+      "status": 200
+    },
+    {
+      "role": "Admissions",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "inventory.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "purchasing.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "sales.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "fleet.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "transport.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "courses.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "search:Item:own",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "nested-foreign-class",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Admissions",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Admissions",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Admissions",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Teacher",
+      "check": "school.classes:own",
+      "status": 200
+    },
+    {
+      "role": "Teacher",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "inventory.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "purchasing.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "sales.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "fleet.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "transport.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "courses.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Teacher",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "search:Item:own",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "nested-foreign-class",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Teacher",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Teacher",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Teacher",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Cashier",
+      "check": "school.classes:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "fees.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Cashier",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "inventory.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "purchasing.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "sales.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Cashier",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "fleet.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "transport.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "courses.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "search:Student:own",
+      "status": 200
+    },
+    {
+      "role": "Cashier",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "search:Item:own",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "nested-foreign-class",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Cashier",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Cashier",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Cashier",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "school.classes:own",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "fees.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "inventory.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "purchasing.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "sales.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "payroll.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "fleet.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "transport.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "courses.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "search:Student:own",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "search:Item:own",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "nested-foreign-class",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Accountant",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Accountant",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Accountant",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Inventory",
+      "check": "school.classes:own",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "inventory.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Inventory",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "purchasing.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Inventory",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "sales.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Inventory",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "fleet.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "transport.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "courses.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "search:Item:own",
+      "status": 200
+    },
+    {
+      "role": "Inventory",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "nested-foreign-class",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Inventory",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Inventory",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Inventory",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Procurement",
+      "check": "school.classes:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "inventory.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Procurement",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "purchasing.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Procurement",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "sales.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "fleet.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "transport.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "courses.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "search:Item:own",
+      "status": 200
+    },
+    {
+      "role": "Procurement",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "nested-foreign-class",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Procurement",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Procurement",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Procurement",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "HR",
+      "check": "school.classes:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "inventory.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "purchasing.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "sales.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "employees.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "HR",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "payroll.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "HR",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "fleet.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "transport.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "courses.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "search:Item:own",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "nested-foreign-class",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "HR",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "HR",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "HR",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Transport",
+      "check": "school.classes:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "inventory.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "purchasing.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "sales.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "fleet.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Transport",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "transport.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Transport",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "courses.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "search:Item:own",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "nested-foreign-class",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Transport",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Transport",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Transport",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Student",
+      "check": "school.classes:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "inventory.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "purchasing.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "sales.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "fleet.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "transport.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "courses.workspace:own",
+      "status": 200
+    },
+    {
+      "role": "Student",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "search:Item:own",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "nested-foreign-class",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Student",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Student",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Student",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Guardian",
+      "check": "school.classes:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "inventory.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "purchasing.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "sales.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "fleet.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "transport.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "courses.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "search:Item:own",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "nested-foreign-class",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Guardian",
+      "check": "mass-assigned-privilege",
+      "status": 422
+    },
+    {
+      "role": "Guardian",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Guardian",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "login",
+      "status": 200
+    },
+    {
+      "role": "Operator",
+      "check": "school.classes:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "school.classes:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "fees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "fees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "inventory.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "inventory.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "purchasing.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "purchasing.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "sales.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "sales.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "employees.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "employees.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "payroll.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "payroll.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "fleet.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "fleet.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "transport.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "transport.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "courses.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "courses.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "identity.workspace:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "identity.workspace:foreign-campus",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "search:Student:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "search:Student:foreign",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "search:Item:own",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "search:Item:foreign",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "nested-foreign-class",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "native:/api/resource/Student",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "native:/api/resource/Employee",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "native:/api/resource/Sales%20Invoice",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "native:/api/method/frappe.desk.search.search_link",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "native:/app/employee",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "native:/printview",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "legacy-rpc",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-financial-mutation",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "mass-assigned-privilege",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "other-site-bootstrap",
+      "status": 200
+    },
+    {
+      "role": "Operator",
+      "check": "other-site-private-read",
+      "status": 403
+    },
+    {
+      "role": "Owner",
+      "check": "report-queued",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "own-report-download",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "report-queued",
+      "status": 200
+    },
+    {
+      "role": "Principal",
+      "check": "own-report-download",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "report-queued",
+      "status": 200
+    },
+    {
+      "role": "Coordinator",
+      "check": "own-report-download",
+      "status": 200
+    },
+    {
+      "role": "Teacher",
+      "check": "report-queued",
+      "status": 200
+    },
+    {
+      "role": "Teacher",
+      "check": "own-report-download",
+      "status": 200
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Owner",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Principal",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Coordinator",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Admissions",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Teacher",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Cashier",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Accountant",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Inventory",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Procurement",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "HR",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Transport",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Student",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-export:Owner",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-export:Principal",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-export:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Guardian",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 404
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-report-detail:Owner",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-export:Owner",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-job-mutation:Owner",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-report-detail:Principal",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-export:Principal",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-job-mutation:Principal",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-report-detail:Coordinator",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-export:Coordinator",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-job-mutation:Coordinator",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-report-detail:Teacher",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-export:Teacher",
+      "status": 403
+    },
+    {
+      "role": "Operator",
+      "check": "foreign-requester-job-mutation:Teacher",
+      "status": 403
+    }
+  ],
+  "limitations": [
+    "Fourteen product roles; operator has no support grant in this matrix. Granted/revoked support is tested separately in the browser suite.",
+    "Eleven module entry points plus nested class, financial mutation, upstream, report-job/export and independent-site checks; not every field/action permutation.",
+    "Private report downloads are exercised; other attachment classes are covered by separate HTTP/native suites.",
+    "Realtime transport is disabled in the local pilot; no socket-server channel certification.",
+    "Same-machine loopback tests use the trusted site-routing header; production proxy must strip untrusted forwarding headers."
+  ]
+}

@@ -1,0 +1,10 @@
+daymark.tests.test_accounting.TestAccounting
+    ✔  test_advance_partial_allocation_retry_no_new_cash_and_scope
+    ✔  test_advance_refund_reconciles_and_approved_reverse_restores_balance
+    ✔  test_credit_refund_consumes_only_available_credit_and_cannot_cross_student
+    ✔  test_expense_journal_and_reversal_balance_and_remain_independently_approved
+    ✔  test_opening_receivable_uses_temporary_account_original_date_and_no_admission
+    ✔  test_revoked_requester_and_other_campus_control_accounts_are_denied
+    ✔  test_self_approval_limit_expiry_and_closed_period_are_denied
+Ran 7 tests in 12.241s
+OK

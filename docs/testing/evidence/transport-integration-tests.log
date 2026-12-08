@@ -1,0 +1,4 @@
+2026-12-01 · daymark-test.localhost · seven pinned apps
+bench --site daymark-test.localhost run-tests --app daymark --module daymark.tests.test_transport
+Ran 7 tests in 19.583s
+OK
