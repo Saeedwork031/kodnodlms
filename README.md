@@ -1,6 +1,6 @@
 # Daymark LMS and school management
 
-A working local Vue 3 + TypeScript application backed by a custom Frappe app, with ERPNext, Education, Learning and HRMS as the systems of record. The backend uses feature modules, thin validated APIs, scoped policies and native posting adapters. The frontend uses feature folders, typed APIs, shared primitives and enforced dependency boundaries. Upstream source and the NestJS architecture reference were not modified.
+A working local Vue 3 + TypeScript application backed by a custom Frappe app, with ERPNext, Education, Learning and HRMS as the systems of record. The backend uses feature modules, thin validated APIs, scoped policies and native posting adapters.The frontend uses feature folders, typed APIs, shared primitives and enforced dependency boundaries. Upstream source and the NestJS architecture reference were not modified.
 
 The local application covers the 27 modules in the supplied [implementation prompt](docs/requirements-master.md). It is **not approved for production**. [Release conditions](docs/operations/release-readiness.md) distinguish missing original sources, real-school policy approvals, external integrations and unrun deployment/usability checks from the tested local workflows.
 
